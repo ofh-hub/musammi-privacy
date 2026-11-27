@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية | مُسمِّع · Musammi Privacy Policy</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق مُسمِّع (Musammi) لقراءة المصحف وتسميع الحفظ · Privacy policy for the Musammi Quran reading and recitation app.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23174C42'/%3E%3Cpath d='M18 42V22l14 10 14-10v20' fill='none' stroke='%23FAF8F3' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #faf8f3;
+    --surface: #ffffff;
+    --surface-muted: #f1ede3;
+    --text: #1d2321;
+    --muted: #5d6662;
+    --border: #e3ddd0;
+    --primary: #174c42;
+    --primary-soft: #e3efe9;
+    --link: #17614f;
+    --shadow: 0 1px 2px rgba(23, 76, 66, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101413;
+      --surface: #171d1b;
+      --surface-muted: #1f2724;
+      --text: #e9eeec;
+      --muted: #a5b0ac;
+      --border: #2b3532;
+      --primary: #7cc4ad;
+      --primary-soft: #1d3a32;
+      --link: #8fd3bd;
+      --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101413;
+    --surface: #171d1b;
+    --surface-muted: #1f2724;
+    --text: #e9eeec;
+    --muted: #a5b0ac;
+    --border: #2b3532;
+    --primary: #7cc4ad;
+    --primary-soft: #1d3a32;
+    --link: #8fd3bd;
+    --shadow: none;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "IBM Plex Sans Arabic", "Segoe UI", system-ui, -apple-system, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+  [lang="en"] { line-height: 1.7; }
+  .bar {
+    position: sticky; top: 0; z-index: 2;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .bar-inner {
+    max-width: 860px; margin: 0 auto; padding: 10px 16px;
+    display: flex; align-items: center; gap: 12px; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 8px; background: var(--primary);
+    display: grid; place-items: center; color: var(--bg); font-size: 15px; flex: none;
+  }
+  .brand-name { white-space: nowrap; }
+  .controls { display: flex; gap: 6px; flex-wrap: nowrap; }
+  @media (max-width: 480px) {
+    .brand-en { display: none; }
+    .controls button { padding: 8px 10px; }
+  }
+  .controls button {
+    font: inherit; font-size: 14px; line-height: 1; cursor: pointer;
+    padding: 9px 12px; min-height: 38px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  }
+  .controls button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 8px 16px 48px; }
+  article + article { border-top: 1px dashed var(--border); margin-top: 40px; padding-top: 8px; }
+  html.js article[hidden] { display: none; }
+  h1 { font-size: 1.75rem; line-height: 1.35; margin: 28px 0 4px; color: var(--primary); }
+  h2 { font-size: 1.2rem; line-height: 1.45; margin: 34px 0 8px; scroll-margin-top: 72px; }
+  h2 .n { color: var(--primary); margin-inline-end: 6px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-inline-start: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); font-size: 0.93rem; margin-bottom: 18px; }
+  .summary {
+    background: var(--primary-soft); border: 1px solid var(--border); border-radius: 16px;
+    padding: 14px 18px; box-shadow: var(--shadow);
+  }
+  .summary h2 { margin-top: 4px; }
+  .summary ul { margin-bottom: 4px; }
+  nav.toc {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    padding: 12px 18px; margin: 18px 0 8px; box-shadow: var(--shadow);
+  }
+  nav.toc strong { display: block; margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-inline-start: 22px; columns: 2; column-gap: 28px; font-size: 0.95rem; }
+  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
+  .table-wrap { overflow-x: auto; margin: 8px 0 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; min-width: 560px; }
+  th, td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  .note { color: var(--muted); font-size: 0.93rem; }
+  .contact {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 12px 18px;
+  }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.88rem; }
+  bdi, .ltr { unicode-bidi: isolate; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">م</span><span class="brand-name"><span lang="ar">مُسمِّع</span><span class="brand-en" lang="en"> · Musammi</span></span></div>
+    <div class="controls" role="group" aria-label="Language and theme · اللغة والمظهر">
+      <button type="button" data-lang="ar" aria-pressed="true" lang="ar">العربية</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" id="theme" aria-label="Toggle dark mode · الوضع الليلي">◐</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================== العربية ===================== -->
+<article id="ar" lang="ar" dir="rtl">
+  <h1>سياسة الخصوصية لتطبيق مُسمِّع</h1>
+  <p class="meta">تاريخ السريان وآخر تحديث: 28 نوفمبر 2026</p>
+
+  <section class="summary" aria-labelledby="ar-summary">
+    <h2 id="ar-summary">باختصار</h2>
+    <ul>
+      <li>لا حساب ولا تسجيل دخول، ولا يطلب التطبيق اسمك أو بريدك أو رقمك أو عمرك.</li>
+      <li>لا إعلانات، ولا أدوات تحليلات أو تتبّع.</li>
+      <li>ليس لمُسمِّع خوادم تجمع بياناتك: سجل حفظك وأخطاؤك وإعداداتك محفوظة على جهازك.</li>
+      <li>أثناء التسميع فقط يُرسل صوتك إلى خدمة التعرف على الكلام في نظام جهازك (Google في أندرويد، وApple في iOS) لتحويله إلى نص. ولا يحفظ التطبيق صوتك.</li>
+      <li>الاشتراك في «مُسمِّع بلس» عبر App Store أو Google Play، وتديره خدمة RevenueCat بمعرّف مجهول.</li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="المحتويات">
+    <strong>المحتويات</strong>
+    <ol>
+      <li><a href="#ar-1">من نحن ونطاق السياسة</a></li>
+      <li><a href="#ar-2">البيانات الشخصية</a></li>
+      <li><a href="#ar-3">الميكروفون والتسجيلات الصوتية</a></li>
+      <li><a href="#ar-4">معالجة التلاوة والذكاء الاصطناعي</a></li>
+      <li><a href="#ar-5">بيانات الحفظ والمراجعة والأخطاء</a></li>
+      <li><a href="#ar-6">التخزين المحلي والسحابي</a></li>
+      <li><a href="#ar-7">الاشتراكات والمدفوعات (RevenueCat)</a></li>
+      <li><a href="#ar-8">خدمات الأطراف الثالثة</a></li>
+      <li><a href="#ar-9">حماية البيانات وتشفيرها</a></li>
+      <li><a href="#ar-10">مدة الاحتفاظ بالبيانات</a></li>
+      <li><a href="#ar-11">حذف الحساب والبيانات</a></li>
+      <li><a href="#ar-12">حقوقك</a></li>
+      <li><a href="#ar-13">خصوصية الأطفال</a></li>
+      <li><a href="#ar-14">أذونات التطبيق</a></li>
+      <li><a href="#ar-15">التواصل مع المطوّر</a></li>
+      <li><a href="#ar-16">تحديثات هذه السياسة</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="ar-1"><span class="n">1.</span>من نحن ونطاق السياسة</h2>
+  <p>«مُسمِّع» (<span class="ltr">Musammi</span>) تطبيق لقراءة المصحف وتسميع الحفظ، يطوّره <strong>عمر الحربي</strong>، مطوّر فرد في المملكة العربية السعودية، وهو المسؤول عن معالجة البيانات الموصوفة في هذه السياسة.</p>
+  <p>تشرح هذه السياسة ما يحدث لبياناتك عند استعمال التطبيق على أندرويد وiOS، بما فيه اشتراك «مُسمِّع بلس». وكلمة «نحن» فيها تعني المطوّر.</p>
+
+  <h2 id="ar-2"><span class="n">2.</span>البيانات الشخصية</h2>
+  <ul>
+    <li>لا يطلب التطبيق ولا يجمع: الاسم، أو البريد الإلكتروني، أو رقم الهاتف، أو العمر، أو الموقع، أو جهات الاتصال، أو الصور، أو معرّف الإعلانات.</li>
+    <li>لا يوجد حساب في التطبيق، ولا نشغّل خوادم تستقبل بياناتك.</li>
+    <li>ما ينشأ عن استعمالك (سجل التسميع والأخطاء والعلامات والإعدادات) يُحفظ على جهازك ولا يصل إلينا، ولا نستطيع الاطلاع عليه.</li>
+    <li>تصل بعض البيانات إلى أطراف أخرى لتقديم الخدمة، كما يأتي: الصوت أثناء التسميع إلى خدمة التعرف على الكلام (القسم 4)، وبيانات الاشتراك إلى RevenueCat والمتجر (القسم 7)، وطلبات ملفات التلاوة إلى EveryAyah (القسم 8).</li>
+    <li>لا نبيع البيانات، ولا نشاركها لأغراض إعلانية.</li>
+  </ul>
+
+  <h2 id="ar-3"><span class="n">3.</span>الميكروفون والتسجيلات الصوتية</h2>
+  <ul>
+    <li>يطلب التطبيق إذن الميكروفون، وفي iOS إذن التعرف على الكلام، حين تبدأ أول تسميع.</li>
+    <li>يعمل الميكروفون أثناء جلسة التسميع فقط، وفي «فحص الميكروفون» حين تفتحه، وتظهر حالته في الشاشة.</li>
+    <li>لا يحفظ التطبيق تسجيلات صوتية في ملفات، ولا يرسل صوتك إلينا.</li>
+    <li>أثناء التسميع يُبث الصوت لحظيًا إلى خدمة التعرف على الكلام في نظام جهازك لتحويله إلى نص (القسم 4).</li>
+    <li>«فحص الميكروفون» يقيس مستوى الصوت على جهازك فقط، ولا يرسل الصوت إلى أي جهة.</li>
+    <li>يمكنك سحب الإذن متى شئت من إعدادات الجهاز. تبقى القراءة والاستماع، ويتوقف التسميع.</li>
+  </ul>
+
+  <h2 id="ar-4"><span class="n">4.</span>معالجة التلاوة والذكاء الاصطناعي</h2>
+  <ul>
+    <li>لا يستعمل مُسمِّع نموذج ذكاء اصطناعي خاصًّا به، ولا خوادم خاصة به لتحليل التلاوة.</li>
+    <li>تحويل الصوت إلى نص تقوم به خدمة التعرف على الكلام في نظام التشغيل، عبر الإنترنت، باللغة العربية:
+      <ul>
+        <li>أندرويد: خدمة التعرف الافتراضية في جهازك، وهي غالبًا من Google.</li>
+        <li>iOS: خدمة التعرف على الكلام من Apple.</li>
+      </ul>
+      تعتمد هذه الخدمات على تعلّم الآلة، وتعالج الصوت وفق سياسات الخصوصية لدى Google وApple، ولا نتحكم في ذلك. وقد تتيح لك إعدادات جهازك التحكم في مشاركة التسجيلات لتحسين خدماتهما.</li>
+    <li>مقارنة النص الناتج بكلمات المصحف وتحديد الأخطاء تتم على جهازك، بمطابقة نصية مع نص المصحف الموثّق، لا بنموذج ذكاء اصطناعي.</li>
+    <li>لا يولّد التطبيق نصوص الآيات، ولا نستعمل صوتك أو تلاوتك لتدريب أي نموذج.</li>
+    <li>يكشف التطبيق أخطاء الكلمات (كلمة مختلفة أو محذوفة)، ولا يقيّم الحركات وأحكام التجويد بدقة.</li>
+  </ul>
+
+  <h2 id="ar-5"><span class="n">5.</span>بيانات الحفظ والمراجعة والأخطاء</h2>
+  <p>هذه البيانات تُحفظ على جهازك فقط:</p>
+  <ul>
+    <li><strong>جلسات التسميع:</strong> التاريخ والوقت والمدة، والسورة والآيات، وعدد الإعادات ومرات عرض الآية.</li>
+    <li><strong>الأخطاء:</strong> نوع الخطأ وموضعه، والكلمة الصحيحة، والكلمة التي سمعها نظام التعرف مكانها حين تتوفر، لتُعرض مع الخطأ. ولا يُحفظ باقي النص المسموع.</li>
+    <li><strong>المراجعة والتعلم:</strong> العلامات، وملاحظاتك على الآيات، وخطط الحفظ والمراجعة ومواعيدها، ونتائج الاختبارات والتمارين، ومسارات التعلم، وآخر صفحة قرأتها.</li>
+    <li><strong>الإعدادات:</strong> المظهر، واللغة، والهدف اليومي، ووقت التذكير، وغيرها، ونسخة مؤقتة من حالة اشتراكك.</li>
+    <li><strong>مسودة الجلسة الجارية:</strong> لاستعادتها إن أُغلق التطبيق فجأة.</li>
+  </ul>
+
+  <h2 id="ar-6"><span class="n">6.</span>التخزين المحلي والسحابي</h2>
+  <ul>
+    <li>يُخزَّن كل ما سبق في قاعدة بيانات داخل مساحة التطبيق الخاصة على جهازك.</li>
+    <li>لا يملك مُسمِّع تخزينًا سحابيًّا، ولا يزامن بياناتك مع أي خادم.</li>
+    <li><strong>النسخ الاحتياطي في نظام جهازك:</strong> قد يشمل نسخ جهازك الاحتياطي (iCloud في iOS، والنسخ الاحتياطي في Google على أندرويد) بيانات التطبيق، بحسب إعدادات جهازك وحسابك. تديره Apple أو Google وفق سياستيهما.</li>
+    <li><strong>«نسخة احتياطية (ملف)»:</strong> تصدير يدوي تبدؤه أنت من الإعدادات. ينشئ ملف JSON غير مشفّر بسجلك وعلاماتك وإعداداتك، ترسله أنت إلى حيث تختار. انتبه لمن تشاركه معه.</li>
+    <li>التذكير اليومي إشعار محلي يجدوله جهازك ولا يمر بأي خادم. وأدوات الشاشة الرئيسية في أندرويد تُعرض من بيانات جهازك.</li>
+  </ul>
+
+  <h2 id="ar-7"><span class="n">7.</span>الاشتراكات والمدفوعات (RevenueCat)</h2>
+  <ul>
+    <li>«مُسمِّع بلس» اشتراك شهري أو سنوي يتجدد تلقائيًّا، يُشترى عبر App Store أو Google Play. يعالج المتجر الدفع، ولا تصل إلينا بيانات بطاقتك ولا حسابك في المتجر.</li>
+    <li>تدير الاشتراكَ شركةُ RevenueCat, Inc.:
+      <ul>
+        <li>تنشئ مكتبتها في التطبيق معرّفًا مجهولًا لك، يظهر في «إدارة الاشتراك».</li>
+        <li>تتلقى بيانات الشراء من المتجر وتتحقق منها: المنتج، وتواريخ الشراء والتجديد والانتهاء، ومعرّفات المعاملات وإثباتها.</li>
+        <li>قد تتلقى معلومات تقنية مثل نوع الجهاز ونظام التشغيل وإصدار التطبيق ودولة المتجر وعنوان IP.</li>
+      </ul></li>
+    <li>لا يربط التطبيق هذا المعرّف باسمك أو بريدك، ولا يرسل إلى RevenueCat سجل حفظك ولا صوتك.</li>
+    <li>الإلغاء والاسترداد من إعدادات حسابك في المتجر أو من «إدارة الاشتراك» في التطبيق، ويخضع الاسترداد لسياسات Apple وGoogle.</li>
+    <li>إذا انتهى اشتراكك تبقى بياناتك على جهازك، وتعود ميزات بلس بها إن اشتركت من جديد.</li>
+  </ul>
+
+  <h2 id="ar-8"><span class="n">8.</span>خدمات الأطراف الثالثة</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>الجهة</th><th>الغرض</th><th>ما تتلقاه</th><th>سياسة الخصوصية</th></tr></thead>
+      <tbody>
+        <tr><td>Google (أندرويد)</td><td>التعرف على الكلام، ومتجر Google Play والدفع</td><td>الصوت أثناء التسميع، وبيانات الشراء</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+        <tr><td>Apple (iOS)</td><td>التعرف على الكلام، وApp Store والدفع</td><td>الصوت أثناء التسميع، وبيانات الشراء</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td></tr>
+        <tr><td>RevenueCat</td><td>إدارة الاشتراكات</td><td>المعرّف المجهول، وبيانات الشراء، ومعلومات تقنية</td><td><a href="https://www.revenuecat.com/privacy/" rel="noopener">revenuecat.com/privacy</a></td></tr>
+        <tr><td>EveryAyah (<span class="ltr">everyayah.com</span>)</td><td>ملفات التلاوة حين تستمع إلى قارئ</td><td>طلبات الملفات وعنوان IP، كأي موقع</td><td>لا تنشر سياسة خصوصية</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">لكل جهة سياستها الخاصة. ولا يتضمن التطبيق أدوات إعلانات أو تحليلات أو تقارير أعطال من أطراف ثالثة.</p>
+
+  <h2 id="ar-9"><span class="n">9.</span>حماية البيانات وتشفيرها</h2>
+  <ul>
+    <li>تُحفظ البيانات في مساحة التطبيق الخاصة التي يعزلها النظام عن التطبيقات الأخرى. ويحميها تشفير التخزين في الأجهزة الحديثة حين يُضبط قفل الشاشة. لا يضيف التطبيق تشفيرًا خاصًّا لقاعدة بياناته.</li>
+    <li>الاتصال بـ RevenueCat وEveryAyah مشفّر (HTTPS)، واتصال خدمة التعرف على الكلام تديره Google أو Apple.</li>
+    <li>«وضع الخصوصية» في الإعدادات يمنع لقطات الشاشة، ويخفي تقدّمك وسجلّك حتى تضغط «إظهار».</li>
+    <li>ملف النسخة الاحتياطية غير مشفّر، فاحفظه في مكان آمن.</li>
+  </ul>
+
+  <h2 id="ar-10"><span class="n">10.</span>مدة الاحتفاظ بالبيانات</h2>
+  <ul>
+    <li><strong>على جهازك:</strong> حتى تحذفها من التطبيق أو تحذف التطبيق. وتبقى نسخ النظام الاحتياطية بحسب إعداداتك.</li>
+    <li><strong>الصوت:</strong> لا يحتفظ به التطبيق. ومدة احتفاظ Google أو Apple به وفق سياستيهما.</li>
+    <li><strong>RevenueCat:</strong> ما دام ذلك لازمًا لإدارة الاشتراك والوفاء بالالتزامات النظامية. ويمكنك طلب الحذف (القسم 11).</li>
+    <li><strong>سجلات الشراء</strong> لدى Apple وGoogle وفق سياستيهما.</li>
+  </ul>
+
+  <h2 id="ar-11"><span class="n">11.</span>حذف الحساب والبيانات</h2>
+  <ul>
+    <li>لا يوجد حساب لحذفه.</li>
+    <li><strong>من التطبيق:</strong> الإعدادات ← البيانات المحلية ← «حذف سجل الحفظ» أو «حذف جميع البيانات المحلية». أو احذف التطبيق من جهازك.</li>
+    <li><strong>بيانات اشتراكك لدى RevenueCat:</strong> راسلنا (القسم 15) مع المعرّف المجهول الظاهر في «إدارة الاشتراك»، أو رقم الطلب من إيصال الشراء من المتجر، فنحذف سجلّك ونؤكد لك ذلك. ألغِ الاشتراك من المتجر أولًا إن كان فعّالًا؛ فالحذف لا يلغيه.</li>
+    <li><strong>سجلات الشراء لدى Apple أو Google:</strong> تُدار من حسابك لديهما.</li>
+  </ul>
+
+  <h2 id="ar-12"><span class="n">12.</span>حقوقك</h2>
+  <p>بحسب الأنظمة المعمول بها، ومنها نظام حماية البيانات الشخصية في المملكة العربية السعودية، لك:</p>
+  <ul>
+    <li><strong>العلم</strong> بكيفية معالجة بياناتك، وهذه السياسة تبيّن ذلك.</li>
+    <li><strong>الوصول</strong> إلى بياناتك: تراها في التطبيق، ويمكنك تصديرها في ملف.</li>
+    <li><strong>تصحيحها وتحديثها.</strong></li>
+    <li><strong>حذفها</strong> (القسم 11).</li>
+    <li><strong>سحب موافقتك:</strong> بسحب إذن الميكروفون، أو بالتوقف عن استعمال التطبيق.</li>
+    <li><strong>تقديم شكوى</strong> إلى الجهة المختصة، وهي في المملكة الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).</li>
+  </ul>
+  <p>لأي طلب يخص بيانات الاشتراك لدى RevenueCat، راسلنا (القسم 15).</p>
+
+  <h2 id="ar-13"><span class="n">13.</span>خصوصية الأطفال</h2>
+  <ul>
+    <li>مُسمِّع مناسب لجميع الأعمار، ويمكن أن يستعمله الأطفال، بمن فيهم من هم دون 13 سنة.</li>
+    <li>لا يطلب التطبيق من أي مستخدم اسمه أو عمره أو بريده. ولا يعرض إعلانات، ولا يتضمن أدوات تحليلات أو تتبّع، ولا محادثات أو مشاركة اجتماعية.</li>
+    <li>أثناء التسميع يُرسل صوت الطفل إلى خدمة التعرف على الكلام في الجهاز (Google أو Apple)، كما في القسم 4. ننصح الوالدين بالاطلاع على ذلك. ويمكن منع التسميع بسحب إذن الميكروفون.</li>
+    <li>يتم الشراء عبر حساب المتجر. ويمكن للوالدين طلب الموافقة على المشتريات بأدوات المتجر، مثل «اطلب للشراء» من Apple وFamily Link من Google.</li>
+    <li>يمكن للوالدين حذف بيانات الطفل من التطبيق، أو مراسلتنا لحذف بيانات اشتراكه.</li>
+  </ul>
+
+  <h2 id="ar-14"><span class="n">14.</span>أذونات التطبيق</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>الإذن</th><th>الغرض</th></tr></thead>
+      <tbody>
+        <tr><td>الميكروفون، والتعرف على الكلام (iOS)</td><td>التسميع، وفحص الميكروفون</td></tr>
+        <tr><td>الإشعارات</td><td>التذكير اليومي، إن فعّلته</td></tr>
+        <tr><td>الإنترنت</td><td>التعرف على الكلام، والاستماع إلى القرّاء، والاشتراك</td></tr>
+        <tr><td>الاهتزاز</td><td>التنبيه عند الخطأ (يمكن إيقافه من الإعدادات)</td></tr>
+        <tr><td>التشغيل بعد إقلاع الجهاز (أندرويد)</td><td>إعادة جدولة التذكير بعد إعادة تشغيل الجهاز</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="ar-15"><span class="n">15.</span>التواصل مع المطوّر</h2>
+  <div class="contact">
+    <p><strong>عمر الحربي</strong>، المملكة العربية السعودية</p>
+    <p>البريد: <a href="mailto:user.ofh@gmail.com" class="ltr" dir="ltr">user.ofh@gmail.com</a></p>
+    <p class="note">لأسئلة الخصوصية وطلبات حذف البيانات.</p>
+  </div>
+
+  <h2 id="ar-16"><span class="n">16.</span>تحديثات هذه السياسة</h2>
+  <p>قد نحدّث هذه السياسة حين يتغير التطبيق أو الخدمات التي يستعملها. وننشر النسخة الجديدة في هذه الصفحة مع تاريخ «آخر تحديث» أعلاها.</p>
+</article>
+
+<!-- ===================== English ===================== -->
+<article id="en" lang="en" dir="ltr">
+  <h1>Musammi Privacy Policy</h1>
+  <p class="meta">Effective and last updated: November 28, 2026</p>
+
+  <section class="summary" aria-labelledby="en-summary">
+    <h2 id="en-summary">In short</h2>
+    <ul>
+      <li>No account or sign-in. The app doesn't ask for your name, email, phone number or age.</li>
+      <li>No ads, and no analytics or tracking tools.</li>
+      <li>Musammi has no servers that collect your data: your recitation history, mistakes and settings stay on your device.</li>
+      <li>Only during a recitation session, your voice is sent to your device's speech recognition service (Google on Android, Apple on iOS) to turn it into text. The app doesn't save your voice.</li>
+      <li>Musammi Plus subscriptions go through the App Store or Google Play and are managed by RevenueCat under an anonymous ID.</li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#en-1">Who we are and scope</a></li>
+      <li><a href="#en-2">Personal data</a></li>
+      <li><a href="#en-3">Microphone and audio</a></li>
+      <li><a href="#en-4">Recitation processing and AI</a></li>
+      <li><a href="#en-5">Memorization, review and mistake data</a></li>
+      <li><a href="#en-6">Local and cloud storage</a></li>
+      <li><a href="#en-7">Subscriptions and payments (RevenueCat)</a></li>
+      <li><a href="#en-8">Third-party services</a></li>
+      <li><a href="#en-9">Data protection and encryption</a></li>
+      <li><a href="#en-10">Data retention</a></li>
+      <li><a href="#en-11">Deleting your account and data</a></li>
+      <li><a href="#en-12">Your rights</a></li>
+      <li><a href="#en-13">Children's privacy</a></li>
+      <li><a href="#en-14">App permissions</a></li>
+      <li><a href="#en-15">Contact the developer</a></li>
+      <li><a href="#en-16">Changes to this policy</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="en-1"><span class="n">1.</span>Who we are and scope</h2>
+  <p>Musammi (<span lang="ar" dir="rtl">مُسمِّع</span>) is an app for reading the Quran and reciting it from memory. It is developed by <strong>Omar Alharbi</strong>, an individual developer in Saudi Arabia, who is responsible for the data processing described in this policy.</p>
+  <p>This policy explains what happens to your data when you use the app on Android and iOS, including the Musammi Plus subscription. "We" means the developer.</p>
+
+  <h2 id="en-2"><span class="n">2.</span>Personal data</h2>
+  <ul>
+    <li>The app doesn't ask for or collect your name, email address, phone number, age, location, contacts, photos or advertising ID.</li>
+    <li>There is no account in the app, and we don't run servers that receive your data.</li>
+    <li>What your use creates (recitation history, mistakes, bookmarks, settings) is stored on your device. It doesn't reach us, and we can't see it.</li>
+    <li>Some data reaches other parties to provide the service: your voice during recitation goes to the speech recognition service (section 4), subscription data to RevenueCat and the store (section 7), and recitation audio requests to EveryAyah (section 8).</li>
+    <li>We don't sell data or share it for advertising.</li>
+  </ul>
+
+  <h2 id="en-3"><span class="n">3.</span>Microphone and audio</h2>
+  <ul>
+    <li>The app asks for microphone permission (and, on iOS, speech recognition permission) when you start your first recitation.</li>
+    <li>The microphone is on only during a recitation session, and in "Microphone check" when you open it. Its status is shown on screen.</li>
+    <li>The app doesn't save audio recordings to files, and doesn't send your voice to us.</li>
+    <li>During recitation, audio is streamed in real time to your device's speech recognition service to turn it into text (section 4).</li>
+    <li>"Microphone check" measures your voice level on the device only, and sends no audio anywhere.</li>
+    <li>You can withdraw the permission at any time in your device settings. Reading and listening keep working; recitation stops.</li>
+  </ul>
+
+  <h2 id="en-4"><span class="n">4.</span>Recitation processing and AI</h2>
+  <ul>
+    <li>Musammi doesn't use its own AI model, or its own servers, to analyze your recitation.</li>
+    <li>Speech-to-text is done online, in Arabic, by your operating system's speech recognition service:
+      <ul>
+        <li>Android: your device's default recognition service, usually from Google.</li>
+        <li>iOS: Apple's speech recognition.</li>
+      </ul>
+      These services use machine learning and process audio under Google's and Apple's own privacy policies, which we don't control. Your device settings may let you control whether recordings are shared to improve their services.</li>
+    <li>Comparing the resulting text with the words of the Mushaf, and finding mistakes, happens on your device by text matching against the verified Quran text, not by an AI model.</li>
+    <li>The app doesn't generate Quran text, and we don't use your voice or recitation to train any model.</li>
+    <li>The app detects word mistakes (a different or missing word). It doesn't accurately assess vowel marks or tajweed rules.</li>
+  </ul>
+
+  <h2 id="en-5"><span class="n">5.</span>Memorization, review and mistake data</h2>
+  <p>This data is stored only on your device:</p>
+  <ul>
+    <li><strong>Recitation sessions:</strong> date, time and duration, surah and ayat, and how many retries and ayah reveals.</li>
+    <li><strong>Mistakes:</strong> type and position, the correct word, and the word the recognizer heard in its place when available, shown with the mistake. The rest of the recognized text isn't saved.</li>
+    <li><strong>Review and learning:</strong> bookmarks, your notes on ayat, memorization and review plans and their schedule, test and exercise results, learning paths, and the last page you read.</li>
+    <li><strong>Settings:</strong> theme, language, daily goal, reminder time and similar, plus a cached copy of your subscription status.</li>
+    <li><strong>The current session draft:</strong> to restore it if the app closes unexpectedly.</li>
+  </ul>
+
+  <h2 id="en-6"><span class="n">6.</span>Local and cloud storage</h2>
+  <ul>
+    <li>All of the above is kept in a database inside the app's private storage on your device.</li>
+    <li>Musammi has no cloud storage and doesn't sync your data with any server.</li>
+    <li><strong>Your device's own backups:</strong> your device backup (iCloud on iOS, Google backup on Android) may include the app's data, depending on your device and account settings. Apple or Google manage these backups under their policies.</li>
+    <li><strong>"Backup (file)":</strong> a manual export you start in Settings. It creates an unencrypted JSON file with your history, bookmarks and settings, which you send wherever you choose. Be careful who you share it with.</li>
+    <li>The daily reminder is a local notification scheduled by your device; it doesn't go through any server. Android home screen widgets are drawn from data on your device.</li>
+  </ul>
+
+  <h2 id="en-7"><span class="n">7.</span>Subscriptions and payments (RevenueCat)</h2>
+  <ul>
+    <li>Musammi Plus is a monthly or yearly auto-renewing subscription, bought through the App Store or Google Play. The store processes payment; your card and store account details don't reach us.</li>
+    <li>The subscription is managed by RevenueCat, Inc.:
+      <ul>
+        <li>Its library in the app creates an anonymous ID for you, shown in "Manage subscription".</li>
+        <li>It receives and verifies purchase data from the store: the product; purchase, renewal and expiry dates; and transaction identifiers and proof of purchase.</li>
+        <li>It may receive technical information such as device type, operating system, app version, store country and IP address.</li>
+      </ul></li>
+    <li>The app doesn't link this ID to your name or email, and doesn't send RevenueCat your recitation history or your voice.</li>
+    <li>Cancellations and refunds are handled in your store account settings or through "Manage subscription" in the app. Refunds follow Apple's and Google's policies.</li>
+    <li>If your subscription ends, your data stays on your device, and Plus features use it again if you resubscribe.</li>
+  </ul>
+
+  <h2 id="en-8"><span class="n">8.</span>Third-party services</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Provider</th><th>Purpose</th><th>What it receives</th><th>Privacy policy</th></tr></thead>
+      <tbody>
+        <tr><td>Google (Android)</td><td>Speech recognition; Google Play and payments</td><td>Audio during recitation; purchase data</td><td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td></tr>
+        <tr><td>Apple (iOS)</td><td>Speech recognition; App Store and payments</td><td>Audio during recitation; purchase data</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td></tr>
+        <tr><td>RevenueCat</td><td>Subscription management</td><td>Anonymous ID, purchase data, technical information</td><td><a href="https://www.revenuecat.com/privacy/" rel="noopener">revenuecat.com/privacy</a></td></tr>
+        <tr><td>EveryAyah (everyayah.com)</td><td>Recitation audio when you listen to a reciter</td><td>File requests and IP address, like any website</td><td>Doesn't publish a privacy policy</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Each provider has its own policy. The app includes no third-party advertising, analytics or crash-reporting tools.</p>
+
+  <h2 id="en-9"><span class="n">9.</span>Data protection and encryption</h2>
+  <ul>
+    <li>Data is kept in the app's private storage, which the operating system isolates from other apps. On modern devices it is also protected by storage encryption when a screen lock is set. The app doesn't add its own encryption to its database.</li>
+    <li>Connections to RevenueCat and EveryAyah are encrypted (HTTPS). The connection to the speech recognition service is handled by Google or Apple.</li>
+    <li>"Privacy mode" in Settings blocks screenshots and hides your progress and history until you tap "Show".</li>
+    <li>The backup file isn't encrypted, so keep it somewhere safe.</li>
+  </ul>
+
+  <h2 id="en-10"><span class="n">10.</span>Data retention</h2>
+  <ul>
+    <li><strong>On your device:</strong> until you delete it in the app or uninstall the app. Device backups follow your settings.</li>
+    <li><strong>Audio:</strong> the app doesn't keep it. How long Google or Apple keep it follows their policies.</li>
+    <li><strong>RevenueCat:</strong> as long as needed to manage the subscription and meet legal obligations. You can ask for deletion (section 11).</li>
+    <li><strong>Purchase records</strong> at Apple and Google follow their policies.</li>
+  </ul>
+
+  <h2 id="en-11"><span class="n">11.</span>Deleting your account and data</h2>
+  <ul>
+    <li>There is no account to delete.</li>
+    <li><strong>In the app:</strong> Settings → Local data → "Delete recitation history" or "Delete all local data". Or uninstall the app.</li>
+    <li><strong>Your subscription data at RevenueCat:</strong> email us (section 15) with the anonymous ID shown in "Manage subscription", or the order number from your store receipt. We'll delete your record and confirm. Cancel an active subscription in the store first; deletion doesn't cancel it.</li>
+    <li><strong>Purchase records at Apple or Google</strong> are managed from your account with them.</li>
+  </ul>
+
+  <h2 id="en-12"><span class="n">12.</span>Your rights</h2>
+  <p>Under applicable laws, including Saudi Arabia's Personal Data Protection Law, you have the right:</p>
+  <ul>
+    <li><strong>To be informed</strong> about how your data is processed, which this policy explains.</li>
+    <li><strong>To access</strong> your data: it's visible in the app, and you can export it to a file.</li>
+    <li><strong>To correct and update it.</strong></li>
+    <li><strong>To delete it</strong> (section 11).</li>
+    <li><strong>To withdraw consent:</strong> by withdrawing microphone permission, or by no longer using the app.</li>
+    <li><strong>To complain</strong> to the competent authority, which in Saudi Arabia is the Saudi Data and AI Authority (SDAIA).</li>
+  </ul>
+  <p>For any request about subscription data held by RevenueCat, email us (section 15).</p>
+
+  <h2 id="en-13"><span class="n">13.</span>Children's privacy</h2>
+  <ul>
+    <li>Musammi is suitable for all ages and may be used by children, including children under 13.</li>
+    <li>The app doesn't ask any user for their name, age or email. It shows no ads and includes no analytics or tracking tools, chat or social sharing.</li>
+    <li>During recitation, a child's voice is sent to the device's speech recognition service (Google or Apple), as described in section 4. We recommend parents review this. Recitation can be prevented by withdrawing microphone permission.</li>
+    <li>Purchases go through the store account. Parents can require approval for purchases with store tools, such as Apple's Ask to Buy and Google's Family Link.</li>
+    <li>Parents can delete a child's data in the app, or email us to delete their subscription data.</li>
+  </ul>
+
+  <h2 id="en-14"><span class="n">14.</span>App permissions</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Microphone, and speech recognition (iOS)</td><td>Recitation and microphone check</td></tr>
+        <tr><td>Notifications</td><td>Daily reminder, if you turn it on</td></tr>
+        <tr><td>Internet</td><td>Speech recognition, listening to reciters, and subscriptions</td></tr>
+        <tr><td>Vibration</td><td>Mistake alerts (can be turned off in Settings)</td></tr>
+        <tr><td>Run at startup (Android)</td><td>Reschedule the reminder after the device restarts</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="en-15"><span class="n">15.</span>Contact the developer</h2>
+  <div class="contact">
+    <p><strong>Omar Alharbi</strong>, Saudi Arabia</p>
+    <p>Email: <a href="mailto:user.ofh@gmail.com">user.ofh@gmail.com</a></p>
+    <p class="note">For privacy questions and data deletion requests.</p>
+  </div>
+
+  <h2 id="en-16"><span class="n">16.</span>Changes to this policy</h2>
+  <p>We may update this policy when the app or the services it uses change. We'll publish the new version on this page with the "last updated" date at the top.</p>
+</article>
+</main>
+
+<footer>
+  <p lang="ar" dir="rtl">هذه الصفحة لا تستعمل ملفات تعريف الارتباط ولا أدوات تتبّع، وتستضيفها GitHub Pages.</p>
+  <p lang="en" dir="ltr">This page uses no cookies or tracking, and is hosted on GitHub Pages.</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  var titles = { ar: 'سياسة الخصوصية | مُسمِّع', en: 'Privacy Policy | Musammi' };
+
+  function setLang(lang, remember) {
+    if (lang !== 'ar' && lang !== 'en') lang = 'ar';
+    document.getElementById('ar').hidden = lang !== 'ar';
+    document.getElementById('en').hidden = lang !== 'en';
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = titles[lang];
+    var buttons = document.querySelectorAll('[data-lang]');
+    for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-lang') === lang));
+    var footer = document.querySelectorAll('footer p');
+    for (var j = 0; j < footer.length; j++) footer[j].hidden = footer[j].lang !== lang;
+    if (remember) store.set('lang', lang);
+  }
+
+  var params = new URLSearchParams(location.search);
+  var hash = location.hash.slice(1, 3);
+  var preferred = params.get('lang') || (hash === 'ar' || hash === 'en' ? hash : null) || store.get('lang') ||
+    ((navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en');
+  setLang(preferred, false);
+
+  var langButtons = document.querySelectorAll('[data-lang]');
+  for (var k = 0; k < langButtons.length; k++) {
+    langButtons[k].addEventListener('click', function () {
+      setLang(this.getAttribute('data-lang'), true);
+      window.scrollTo(0, 0);
+    });
+  }
+
+  var saved = store.get('theme');
+  if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  document.getElementById('theme').addEventListener('click', function () {
+    var current = root.getAttribute('data-theme') ||
+      (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    store.set('theme', next);
+  });
+})();
+</script>
+</body>
+</html>
