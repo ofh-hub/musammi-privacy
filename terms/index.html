@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شروط الاستخدام | مُسمِّع · Musammi Terms of Use</title>
+<meta name="description" content="شروط استخدام تطبيق مُسمِّع (Musammi) واشتراك مُسمِّع بلس · Terms of use for the Musammi Quran reading and recitation app and Musammi Plus.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23174C42'/%3E%3Cpath d='M18 42V22l14 10 14-10v20' fill='none' stroke='%23FAF8F3' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #faf8f3;
+    --surface: #ffffff;
+    --surface-muted: #f1ede3;
+    --text: #1d2321;
+    --muted: #5d6662;
+    --border: #e3ddd0;
+    --primary: #174c42;
+    --primary-soft: #e3efe9;
+    --link: #17614f;
+    --shadow: 0 1px 2px rgba(23, 76, 66, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101413;
+      --surface: #171d1b;
+      --surface-muted: #1f2724;
+      --text: #e9eeec;
+      --muted: #a5b0ac;
+      --border: #2b3532;
+      --primary: #7cc4ad;
+      --primary-soft: #1d3a32;
+      --link: #8fd3bd;
+      --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101413;
+    --surface: #171d1b;
+    --surface-muted: #1f2724;
+    --text: #e9eeec;
+    --muted: #a5b0ac;
+    --border: #2b3532;
+    --primary: #7cc4ad;
+    --primary-soft: #1d3a32;
+    --link: #8fd3bd;
+    --shadow: none;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "IBM Plex Sans Arabic", "Segoe UI", system-ui, -apple-system, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+  [lang="en"] { line-height: 1.7; }
+  .bar {
+    position: sticky; top: 0; z-index: 2;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .bar-inner {
+    max-width: 860px; margin: 0 auto; padding: 10px 16px;
+    display: flex; align-items: center; gap: 12px; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 8px; background: var(--primary);
+    display: grid; place-items: center; color: var(--bg); font-size: 15px; flex: none;
+  }
+  .brand-name { white-space: nowrap; }
+  .controls { display: flex; gap: 6px; flex-wrap: nowrap; }
+  @media (max-width: 480px) {
+    .brand-en { display: none; }
+    .controls button { padding: 8px 10px; }
+  }
+  .controls button {
+    font: inherit; font-size: 14px; line-height: 1; cursor: pointer;
+    padding: 9px 12px; min-height: 38px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  }
+  .controls button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 8px 16px 48px; }
+  article + article { border-top: 1px dashed var(--border); margin-top: 40px; padding-top: 8px; }
+  html.js article[hidden] { display: none; }
+  h1 { font-size: 1.75rem; line-height: 1.35; margin: 28px 0 4px; color: var(--primary); }
+  h2 { font-size: 1.2rem; line-height: 1.45; margin: 34px 0 8px; scroll-margin-top: 72px; }
+  h2 .n { color: var(--primary); margin-inline-end: 6px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-inline-start: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); font-size: 0.93rem; margin-bottom: 18px; }
+  .summary {
+    background: var(--primary-soft); border: 1px solid var(--border); border-radius: 16px;
+    padding: 14px 18px; box-shadow: var(--shadow);
+  }
+  .summary h2 { margin-top: 4px; }
+  .summary ul { margin-bottom: 4px; }
+  nav.toc {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    padding: 12px 18px; margin: 18px 0 8px; box-shadow: var(--shadow);
+  }
+  nav.toc strong { display: block; margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-inline-start: 22px; columns: 2; column-gap: 28px; font-size: 0.95rem; }
+  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
+  .table-wrap { overflow-x: auto; margin: 8px 0 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; min-width: 560px; }
+  th, td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  .note { color: var(--muted); font-size: 0.93rem; }
+  .contact {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 12px 18px;
+  }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.88rem; }
+  bdi, .ltr { unicode-bidi: isolate; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">م</span><span class="brand-name"><span lang="ar">مُسمِّع</span><span class="brand-en" lang="en"> · Musammi</span></span></div>
+    <div class="controls" role="group" aria-label="Language and theme · اللغة والمظهر">
+      <button type="button" data-lang="ar" aria-pressed="true" lang="ar">العربية</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" id="theme" aria-label="Toggle dark mode · الوضع الليلي">◐</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================== العربية ===================== -->
+<article id="ar" lang="ar" dir="rtl">
+  <h1>شروط استخدام تطبيق مُسمِّع</h1>
+  <p class="meta">آخر تحديث: 30 نوفمبر 2026 · تسري من: 30 نوفمبر 2026</p>
+
+  <section class="summary" aria-labelledby="ar-summary">
+    <h2 id="ar-summary">باختصار</h2>
+    <ul>
+      <li>المصحف والتسميع وكشف أخطاء الكلمات والسجل والاستماع مجانية. و«مُسمِّع بلس» اشتراك اختياري يضيف أدوات للحفظ والمراجعة.</li>
+      <li>بلس شهري أو سنوي، ويتجدد تلقائيًّا حتى تلغيه. تدفع عبر App Store أو Google Play، ويظهر السعر قبل الشراء.</li>
+      <li>تلغي التجديد من «إدارة الاشتراك» أو من حسابك في المتجر، وتبقى ميزات بلس حتى نهاية المدة المدفوعة. والاسترداد وفق سياسة المتجر.</li>
+      <li>التعرف على التلاوة آلي وقد يخطئ. مُسمِّع أداة تعينك على المراجعة، ولا يغني عن معلّم متقن.</li>
+      <li>التطبيق لمن عمره 13 سنة فأكثر، ومن كان دون 18 سنة فبموافقة وليّه.</li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="المحتويات">
+    <strong>المحتويات</strong>
+    <ol>
+      <li><a href="#ar-1">من نحن وقبول الشروط</a></li>
+      <li><a href="#ar-2">التطبيق وما يقدمه</a></li>
+      <li><a href="#ar-3">الأهلية واستعمال القاصرين</a></li>
+      <li><a href="#ar-4">الاشتراك في مُسمِّع بلس والأسعار</a></li>
+      <li><a href="#ar-5">التجديد التلقائي</a></li>
+      <li><a href="#ar-6">الإلغاء</a></li>
+      <li><a href="#ar-7">الاسترداد</a></li>
+      <li><a href="#ar-8">ترخيص الاستعمال وما لا يجوز</a></li>
+      <li><a href="#ar-9">الملكية الفكرية ومحتوى الأطراف الأخرى</a></li>
+      <li><a href="#ar-10">دقة التسميع والتعرف الآلي على الكلام</a></li>
+      <li><a href="#ar-11">الخدمات الخارجية والتوفّر</a></li>
+      <li><a href="#ar-12">بياناتك</a></li>
+      <li><a href="#ar-13">إخلاء الضمان</a></li>
+      <li><a href="#ar-14">حدود المسؤولية</a></li>
+      <li><a href="#ar-15">إنهاء الاستعمال</a></li>
+      <li><a href="#ar-16">تعديل الشروط</a></li>
+      <li><a href="#ar-17">القانون الواجب التطبيق وحل النزاعات</a></li>
+      <li><a href="#ar-18">أحكام عامة</a></li>
+      <li><a href="#ar-19">التواصل والشكاوى</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="ar-1"><span class="n">1.</span>من نحن وقبول الشروط</h2>
+  <p>«مُسمِّع» (<span class="ltr">Musammi</span>) تطبيق لقراءة المصحف وتسميع الحفظ على أندرويد وiOS، يطوّره <strong>عمر الحربي</strong>، مطوّر فرد في المملكة العربية السعودية. وكلمة «نحن» في هذه الشروط تعني المطوّر، و«أنت» تعني مستخدم التطبيق.</p>
+  <ul>
+    <li>بتنزيل التطبيق أو استعماله توافق على هذه الشروط. فإن لم توافق عليها فلا تستعمله.</li>
+    <li>تشمل هذه الشروط التطبيق كله، ومنه اشتراك «مُسمِّع بلس».</li>
+    <li><a href="../?lang=ar">سياسة الخصوصية</a> جزء من هذه الشروط، وتشرح ما يحدث لبياناتك.</li>
+    <li><strong>في iOS:</strong> ترخيص استعمال التطبيق تحكمه <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">اتفاقية ترخيص المستخدم النهائي القياسية من Apple</a>، وهذه الشروط تضيف إليها. وإن تعارضتا في أمر يخص الترخيص، فالاتفاقية القياسية هي المعتمدة.</li>
+    <li>والشراء من المتجر يخضع أيضًا لشروطه: <a href="https://play.google.com/about/play-terms/">بنود خدمة Google Play</a>، أو <a href="https://www.apple.com/legal/internet-services/itunes/">شروط وأحكام Apple Media Services</a>.</li>
+    <li>هذه الشروط اتفاق بينك وبين المطوّر وحده، وليست Apple ولا Google طرفًا فيها.</li>
+  </ul>
+
+  <h2 id="ar-2"><span class="n">2.</span>التطبيق وما يقدمه</h2>
+  <ul>
+    <li><strong>المجاني:</strong> قراءة المصحف، والتسميع، وكشف أخطاء الكلمات، وسجل الجلسات، والاستماع إلى القرّاء، والبحث، والعلامات، ومسارات التعلم، والتذكير اليومي. وهذه ليست جزءًا من بلس، وتبقى خارجه.</li>
+    <li><strong>مُسمِّع بلس:</strong> اشتراك اختياري يضيف أدوات للحفظ والمراجعة: المراجع العشوائي، وذاكرة الأخطاء المتقدمة، ومدرب الحفظ المتكامل، واختبار الإتقان الشامل، ومدرب المتشابهات، وخريطة الإتقان، ومدرب التلاوة مع قارئ، ومدرب الاسترجاع، ومصحفي الذكي، والمراجعة الصوتية، وإظهار الكلمة والآية التالية، وأدوات الشاشة الرئيسية (على أندرويد حاليًا). وتعرض صفحة بلس في التطبيق كل ميزة وحالتها.</li>
+    <li><strong>لا حساب:</strong> لا تحتاج إلى إنشاء حساب، وتُحفظ بياناتك على جهازك (القسم 12).</li>
+    <li><strong>الإنترنت:</strong> يلزم للتسميع، لأن التعرف على الكلام يتم عبر الإنترنت، وللاستماع إلى القرّاء، وللاشتراك. وتعمل القراءة والسجل دونه.</li>
+    <li>قد نطوّر التطبيق، فنضيف ميزات أو نعدّلها أو نزيلها في التحديثات.</li>
+  </ul>
+
+  <h2 id="ar-3"><span class="n">3.</span>الأهلية واستعمال القاصرين</h2>
+  <ul>
+    <li>التطبيق لمن عمره 13 سنة فأكثر، وغير موجّه للأطفال دون 13 سنة.</li>
+    <li><strong>من 13 إلى 17 سنة:</strong> ويشمل ذلك كل من لم يبلغ سن الرشد بحسب نظام بلده، وهي في المملكة العربية السعودية 18 سنة هجرية. يستعمل التطبيق بموافقة وليّه، ويوافق الولي على هذه الشروط عنه.</li>
+    <li>قبل أول تسميع يطلب التطبيق موافقة صريحة على إرسال الصوت إلى خدمة التعرف على الكلام. ومن كان دون 18 سنة فلا يوافق إلا بعد موافقة وليّه.</li>
+    <li><strong>الشراء:</strong> ومن كان دون 18 سنة فلا يشترك إلا بإذن وليّه. وصاحب حساب المتجر مسؤول عن المشتريات التي تتم به. ويمكن للوالدين اشتراط موافقتهم على المشتريات بأدوات المتجر، مثل «اطلب للشراء» من Apple وFamily Link من Google.</li>
+    <li>إن استعمل التطبيقَ طفلٌ دون 13 سنة، فليكن بإذن والديه وتحت إشرافهما، ويوافقان على هذه الشروط عنه (سياسة الخصوصية، القسم 13).</li>
+  </ul>
+
+  <h2 id="ar-4"><span class="n">4.</span>الاشتراك في مُسمِّع بلس والأسعار</h2>
+  <ul>
+    <li><strong>الخطط:</strong> شهرية أو سنوية.</li>
+    <li><strong>الأسعار في المملكة العربية السعودية:</strong> 29.99 ريالًا للشهر، و199.99 ريالًا للسنة. وفي الدول الأخرى يعرض المتجر سعرًا بعملتك.</li>
+    <li>السعر الذي تلتزم به هو المعروض في صفحة الاشتراك في التطبيق، ثم في نافذة تأكيد الشراء في المتجر قبل أن تدفع. ويطبّق المتجر الضرائب بحسب أنظمة بلدك.</li>
+    <li><strong>الدفع:</strong> يُخصم المبلغ من حسابك في App Store أو Google Play عند تأكيد الشراء. يعالج المتجر الدفع، ولا تصل إلينا بيانات بطاقتك.</li>
+    <li><strong>التجربة المجانية والعروض:</strong> إن عُرضت تجربة مجانية أو سعر تمهيدي، فتظهر مدتها وسعرها وما يحدث بعدها قبل أن تشترك. ويتجدد الاشتراك بعدها بالسعر العادي ما لم تلغِه.</li>
+    <li><strong>التفعيل:</strong> تُفتح ميزات بلس حين يؤكد المتجر الدفع. وإن كان الدفع معلّقًا، تُفتح عند تأكيده.</li>
+    <li><strong>الاشتراك مرتبط بحساب المتجر:</strong> لا حساب في التطبيق، فيرتبط اشتراكك بحسابك في App Store أو Google Play.
+      <ul>
+        <li>على جهاز جديد أو بعد إعادة التثبيت، استعمل «استعادة المشتريات» بالحساب نفسه.</li>
+        <li>الاشتراك من App Store لا يعمل على أندرويد، والاشتراك من Google Play لا يعمل على iOS.</li>
+      </ul></li>
+    <li><strong>دون اتصال:</strong> تبقى ميزات بلس حتى نهاية الفترة التي تحقق منها التطبيق آخر مرة، ثم ثلاثة أيام، حتى يتحقق من المتجر من جديد.</li>
+  </ul>
+
+  <h2 id="ar-5"><span class="n">5.</span>التجديد التلقائي</h2>
+  <ul>
+    <li>يتجدد الاشتراك تلقائيًّا في نهاية كل فترة (شهر أو سنة)، ويُخصم سعر الخطة من حسابك في المتجر، إلى أن تلغيه.</li>
+    <li><strong>App Store:</strong> يتجدد ما لم تلغِ التجديد قبل نهاية الفترة الحالية بـ 24 ساعة على الأقل. ويُخصم مبلغ التجديد خلال الـ 24 ساعة السابقة لنهايتها.</li>
+    <li><strong>Google Play:</strong> يتجدد في بداية الفترة التالية ما لم تلغِه قبلها.</li>
+    <li><strong>تغيّر السعر:</strong> نحتفظ بحق تغيير أسعار الخطط بإشعار مسبق. يُعلمك المتجر بالتغيير قبل سريانه وفق قواعده، ويطلب موافقتك حين تشترط قواعده ذلك. وإن لم توافق، فيمكنك الإلغاء قبل أن يسري السعر الجديد. ولا يتغير سعر فترة دفعت مقابلها.</li>
+    <li><strong>تعذّر الدفع:</strong> يطلب التطبيق تحديث طريقة الدفع من «إدارة الاشتراك»، وتبقى ميزات بلس خلال مهلة السماح إن منحها المتجر. وإن لم يتم الدفع، ينتهي الاشتراك.</li>
+  </ul>
+
+  <h2 id="ar-6"><span class="n">6.</span>الإلغاء</h2>
+  <ul>
+    <li>يمكنك إلغاء التجديد متى شئت:
+      <ul>
+        <li><strong>من التطبيق:</strong> بلس ← الاشتراك ← «إدارة الاشتراك».</li>
+        <li><strong>في iOS:</strong> الإعدادات ← اسمك ← الاشتراكات (<a href="https://support.apple.com/ar-sa/118428">طريقة Apple</a>).</li>
+        <li><strong>في أندرويد:</strong> من الاشتراكات في حسابك على Google Play (<a href="https://support.google.com/googleplay/answer/7018481?hl=ar">طريقة Google</a>).</li>
+      </ul></li>
+    <li>بعد الإلغاء يتوقف التجديد، وتبقى ميزات بلس حتى نهاية الفترة المدفوعة. ولا يُسترد ما بقي منها، إلا وفق سياسة المتجر أو نظام يوجب ذلك.</li>
+    <li>حذف التطبيق لا يلغي الاشتراك. فألغِه من «إدارة الاشتراك» أو من المتجر.</li>
+    <li>حين ينتهي الاشتراك تُقفل ميزات بلس، وتبقى بياناتك على جهازك، وتعود الميزات بها إن اشتركت من جديد. وتبقى الميزات المجانية كما هي.</li>
+  </ul>
+
+  <h2 id="ar-7"><span class="n">7.</span>الاسترداد</h2>
+  <ul>
+    <li>يتم الدفع عبر Apple أو Google، فطلبات الاسترداد تخضع لسياستيهما.</li>
+    <li><strong>App Store:</strong> اطلب الاسترداد من Apple عبر <a href="https://reportaproblem.apple.com" class="ltr" dir="ltr">reportaproblem.apple.com</a> (<a href="https://support.apple.com/ar-sa/118223">طريقة Apple</a>). ولا نستطيع نحن ردّ مبالغ مشتريات App Store.</li>
+    <li><strong>Google Play:</strong> خلال 48 ساعة من الشراء يمكنك طلب الاسترداد من Google Play، وتقرره Google بحسب الشراء (<a href="https://support.google.com/googleplay/answer/15574908?hl=ar">سياسة Google</a>). وبعد ذلك راسلنا (القسم 19) بتاريخ الشراء ورقم الطلب، فننظر في كل طلب على حدة، ولنا أن نردّ المبلغ عبر Google Play.</li>
+    <li>حين يُردّ مبلغ الاشتراك تُقفل ميزات بلس.</li>
+    <li><strong>حق الفسخ في المملكة العربية السعودية:</strong> يمنح نظام التجارة الإلكترونية المستهلك حق فسخ العقد خلال سبعة أيام من التعاقد ما دام لم يستفد من الخدمة، مع استثناءات يحددها النظام. فإن رأيت أنه ينطبق عليك، فراسلنا خلال هذه المدة، وننظر في طلبك وفق النظام. ويُردّ المبلغ عبر المتجر الذي دفعت فيه: في Google Play منا، وفي App Store بطلبك من Apple.</li>
+    <li>لا يحدّ هذا القسم من أي حق في الاسترداد أو الإلغاء تمنحك إياه الأنظمة الملزمة في بلدك.</li>
+  </ul>
+
+  <h2 id="ar-8"><span class="n">8.</span>ترخيص الاستعمال وما لا يجوز</h2>
+  <ul>
+    <li>نمنحك ترخيصًا شخصيًّا محدودًا، غير حصري وغير قابل للنقل، لاستعمال التطبيق على أجهزة تملكها أو تتحكم فيها، لأغراضك الشخصية غير التجارية. وفي iOS يكون ذلك وفق قواعد الاستعمال في اتفاقية Apple القياسية.</li>
+    <li>الترخيص يُمنح ولا يُباع. وكل ما لم يُمنح لك صراحة نحتفظ به.</li>
+    <li><strong>لا يجوز:</strong>
+      <ul>
+        <li>نسخ التطبيق أو تعديله أو بيعه أو تأجيره أو توزيعه، أو إنشاء أعمال مشتقة منه.</li>
+        <li>الهندسة العكسية للتطبيق أو فكّ تجميعه، إلا بالقدر الذي يجيزه النظام صراحة.</li>
+        <li>تجاوز الاشتراك أو قيود الوصول. ومعرّفات الوصول التي نمنحها لفرق مراجعة المتاجر لهم وحدهم، ولا يجوز استعمالها أو مشاركتها لغيرهم.</li>
+        <li>استخراج نص المصحف أو خطوطه أو صفحاته أو ملفات التلاوة من التطبيق لإعادة نشرها.</li>
+        <li>استعمال التطبيق بما يخالف الأنظمة، أو يضر بالتطبيق أو بالخدمات التي يتصل بها أو بغيرك، أو إرسال طلبات آلية إليها عبره.</li>
+        <li>استعمال نص المصحف أو تلاوته بما ينافي حرمة القرآن الكريم.</li>
+      </ul></li>
+  </ul>
+
+  <h2 id="ar-9"><span class="n">9.</span>الملكية الفكرية ومحتوى الأطراف الأخرى</h2>
+  <ul>
+    <li>التطبيق وشيفرته وتصميمه واسم «مُسمِّع» وشعاره ملك للمطوّر.</li>
+    <li><strong>نص المصحف:</strong> من <a href="https://tanzil.net">مشروع تنزيل</a> (<span class="ltr">Tanzil Quran Text</span>، الرسم العثماني، الإصدار 1.1)، بترخيص <span class="ltr">Creative Commons Attribution 3.0</span>، منسوخ حرفيًّا دون تعديل كما يشترط ترخيصه.</li>
+    <li><strong>صفحات المصحف:</strong> رسم صفحات مصحف المدينة النبوية (طبعة 1441هـ) بخطوط مجمع الملك فهد لطباعة المصحف الشريف، وتخطيطها من مكتبة <span class="ltr">QUL</span>. وحقوقها لأصحابها.</li>
+    <li><strong>التلاوات:</strong> تُبث ملفات القرّاء من موقع <span class="ltr">EveryAyah</span>، وحقوقها لأصحابها.</li>
+    <li><strong>خدمات أخرى:</strong> التعرف على الكلام من Google أو Apple، وإدارة الاشتراك من RevenueCat، ولكل منها شروطه.</li>
+    <li>لا تمنحك هذه الشروط أي حق في محتوى الأطراف الأخرى إلا استعماله داخل التطبيق.</li>
+  </ul>
+
+  <h2 id="ar-10"><span class="n">10.</span>دقة التسميع والتعرف الآلي على الكلام</h2>
+  <ul>
+    <li><strong>كيف يعمل:</strong> أثناء التسميع تحوّل خدمة التعرف على الكلام في جهازك صوتك إلى نص عبر الإنترنت، وهي من Google في أندرويد غالبًا، ومن Apple في iOS، وتعتمد على تعلّم الآلة. ثم يقارن التطبيق النص بكلمات المصحف على جهازك بمطابقة نصية، لا بنموذج ذكاء اصطناعي خاص به (سياسة الخصوصية، القسم 4).</li>
+    <li><strong>ما يكشفه:</strong> أخطاء الكلمات، أي كلمة مختلفة أو متروكة. ولا يقيّم الحروف والحركات وأحكام التجويد.</li>
+    <li><strong>قد يخطئ:</strong> قد يفوته خطأ، أو يعدّ كلمة صحيحة خطأً. وذلك بحسب الصوت وسرعته، والضوضاء، والميكروفون، والاتصال، ودقة خدمة التعرف. وحين لا تتبيّن له الكلمة، يعرضها «لم يُسمع بوضوح» ولا يحسبها خطأً.</li>
+    <li><strong>أداة مساعدة:</strong> مُسمِّع يعينك على المراجعة، ولا يغني عن معلّم متقن أو شيخ مُجاز. ونتائج الجلسات والاختبارات وخريطة الإتقان مؤشرات تقريبية، لا شهادة حفظ ولا إجازة.</li>
+    <li>عند الشك في كلمة أو موضع، ارجع إلى مصحف مطبوع موثّق أو إلى معلّم.</li>
+    <li><strong>نص المصحف:</strong> من مصادر موثّقة، ويُتحقق من سلامته ببصمات رقمية واختبارات آلية، ولا يولّد التطبيق نص الآيات. فإن رأيت خطأً في النص أو في عرض صفحة، فراسلنا لنصححه.</li>
+  </ul>
+
+  <h2 id="ar-11"><span class="n">11.</span>الخدمات الخارجية والتوفّر</h2>
+  <ul>
+    <li>يعتمد التسميع والاستماع والاشتراك على خدمات لا نتحكم فيها: خدمة التعرف على الكلام في جهازك، وEveryAyah، وRevenueCat، والمتجر.</li>
+    <li>قد تتوقف هذه الخدمات أو تتغير أو تتعطل مؤقتًا، فلا نضمن عمل التطبيق دون انقطاع أو خطأ.</li>
+    <li>نصدر تحديثات لإصلاح الأخطاء وللتوافق مع أنظمة التشغيل والمتاجر. وقد يلزم التحديث لتعمل بعض الميزات.</li>
+    <li>إن توقفنا عن تقديم بلس، نوقف الاشتراكات الجديدة والتجديد، ويبقى اشتراكك حتى نهاية فترته المدفوعة.</li>
+  </ul>
+
+  <h2 id="ar-12"><span class="n">12.</span>بياناتك</h2>
+  <ul>
+    <li>تشرح <a href="../?lang=ar">سياسة الخصوصية</a> ما يُجمع وما يُرسل وإلى من.</li>
+    <li>بياناتك على جهازك، ولا نحتفظ بنسخة منها. فاحفظ نسخة احتياطية حين تحتاجها، من «نسخة احتياطية (ملف)» في الإعدادات.</li>
+    <li>حذف التطبيق، أو «حذف جميع البيانات المحلية» في الإعدادات، يحذف بياناتك نهائيًّا، ولا نستطيع استعادتها.</li>
+  </ul>
+
+  <h2 id="ar-13"><span class="n">13.</span>إخلاء الضمان</h2>
+  <p>نقدّم التطبيق «كما هو» و«بحسب توفّره»، بالقدر الذي تجيزه الأنظمة. ولا نضمن أن يخلو من الأخطاء، أو أن يناسب غرضًا معيّنًا، أو أن تكون نتائج التعرف دقيقة دائمًا. ولا يمسّ هذا القسم أي ضمان أو حق لا يجوز استبعاده نظامًا.</p>
+
+  <h2 id="ar-14"><span class="n">14.</span>حدود المسؤولية</h2>
+  <ul>
+    <li>بالقدر الذي تجيزه الأنظمة، لا نتحمل المسؤولية عن:
+      <ul>
+        <li>الأضرار غير المباشرة أو التبعية، كفوات الكسب.</li>
+        <li>فقدان البيانات المحفوظة على جهازك، كحذف التطبيق أو تلف الجهاز.</li>
+        <li>الاعتماد على نتائج التعرف أو الاختبارات دون الرجوع إلى مصحف أو معلّم.</li>
+        <li>انقطاع الخدمات الخارجية أو أخطائها (القسم 11).</li>
+      </ul></li>
+    <li>وفي كل الأحوال، لا تتجاوز مسؤوليتنا ما دفعته مقابل «مُسمِّع بلس» في الأشهر الاثني عشر السابقة للمطالبة.</li>
+    <li>لا يستبعد هذا القسم ولا يحدّ مسؤوليتنا عن الغش أو الخطأ الجسيم، ولا عن الفعل الضار، ولا أي مسؤولية لا يجوز استبعادها أو تحديدها نظامًا.</li>
+  </ul>
+
+  <h2 id="ar-15"><span class="n">15.</span>إنهاء الاستعمال</h2>
+  <ul>
+    <li>يمكنك التوقف عن استعمال التطبيق متى شئت بحذفه. وإلغاء الاشتراك يتم مستقلًّا (القسم 6).</li>
+    <li>ينتهي ترخيصك إن خالفت هذه الشروط مخالفة جوهرية، كتجاوز الاشتراك، وعليك حينها التوقف عن استعمال التطبيق.</li>
+    <li>وتبقى بعد انتهاء الترخيص الأحكام التي تقتضي طبيعتها بقاءها، كالملكية الفكرية وحدود المسؤولية والقانون الواجب التطبيق.</li>
+  </ul>
+
+  <h2 id="ar-16"><span class="n">16.</span>تعديل الشروط</h2>
+  <ul>
+    <li>قد نعدّل هذه الشروط حين يتغير التطبيق أو الخدمات أو الأنظمة. وننشر النسخة الجديدة في هذه الصفحة مع تاريخ «آخر تحديث».</li>
+    <li>إن كان التعديل جوهريًّا، كتغيير يمسّ اشتراكك، فنذكره في ملاحظات تحديث التطبيق في المتجر قبل سريانه بمدة معقولة.</li>
+    <li>استمرارك في الاستعمال بعد سريان التعديل موافقة عليه. وإن لم توافق، فتوقف عن الاستعمال وألغِ اشتراكك.</li>
+    <li>لا يغيّر التعديل سعر فترة دفعت مقابلها.</li>
+  </ul>
+
+  <h2 id="ar-17"><span class="n">17.</span>القانون الواجب التطبيق وحل النزاعات</h2>
+  <ul>
+    <li>تخضع هذه الشروط لأنظمة المملكة العربية السعودية.</li>
+    <li>إن نشأ خلاف فراسلنا أولًا (القسم 19)، ونسعى إلى حله وديًّا خلال 30 يومًا من رسالتك.</li>
+    <li>فإن لم يُحلّ، فالمرجع المحاكم المختصة في المملكة العربية السعودية.</li>
+    <li>ولا يحرمك هذا القسم من حماية تمنحك إياها الأنظمة الملزمة في بلد إقامتك.</li>
+  </ul>
+
+  <h2 id="ar-18"><span class="n">18.</span>أحكام عامة</h2>
+  <ul>
+    <li>هذه الشروط، مع سياسة الخصوصية وشروط المتجر، واتفاقية Apple القياسية في iOS، هي الاتفاق الكامل بينك وبيننا بشأن التطبيق.</li>
+    <li>إن بطل حكم منها، بقيت الأحكام الأخرى نافذة.</li>
+    <li>عدم تمسّكنا بحكم في وقت ما لا يعني التنازل عنه.</li>
+    <li>لا يجوز لك نقل حقوقك بموجب هذه الشروط إلى غيرك.</li>
+    <li>الشروط بالعربية والإنجليزية، وإن اختلف النصان فالعربي هو المعتمد.</li>
+  </ul>
+
+  <h2 id="ar-19"><span class="n">19.</span>التواصل والشكاوى</h2>
+  <div class="contact">
+    <p><strong>عمر الحربي</strong>، مطوّر فرد، الرياض، المملكة العربية السعودية</p>
+    <p>البريد: <a href="mailto:user.ofh@gmail.com" class="ltr" dir="ltr">user.ofh@gmail.com</a></p>
+    <p class="note">لأسئلة الشروط والاشتراك، وطلبات الاسترداد في Google Play بعد 48 ساعة، والإبلاغ عن خطأ في نص المصحف.</p>
+    <p><strong>الشكاوى:</strong> راسلنا بالبريد، واكتب «شكوى» في العنوان مع وصف المشكلة وتاريخها. نرد خلال 3 أيام عمل.</p>
+  </div>
+</article>
+
+<!-- ===================== English ===================== -->
+<article id="en" lang="en" dir="ltr">
+  <h1>Musammi Terms of Use</h1>
+  <p class="meta">Last updated: November 30, 2026 · Effective: November 30, 2026</p>
+
+  <section class="summary" aria-labelledby="en-summary">
+    <h2 id="en-summary">In short</h2>
+    <ul>
+      <li>The Mushaf, recitation, word-mistake detection, history and listening are free. Musammi Plus is an optional subscription that adds memorization and review tools.</li>
+      <li>Plus is monthly or yearly and renews automatically until you cancel. You pay through the App Store or Google Play, and the price is shown before you buy.</li>
+      <li>You cancel renewal in "Manage subscription" or in your store account, and Plus stays until the end of the paid period. Refunds follow the store's policy.</li>
+      <li>Recitation recognition is automatic and can make mistakes. Musammi helps you review; it doesn't replace a qualified teacher.</li>
+      <li>The app is for ages 13 and older; anyone under 18 needs a guardian's consent.</li>
+    </ul>
+  </section>
+
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#en-1">Who we are and accepting these terms</a></li>
+      <li><a href="#en-2">The app and what it offers</a></li>
+      <li><a href="#en-3">Eligibility and use by minors</a></li>
+      <li><a href="#en-4">Musammi Plus subscription and prices</a></li>
+      <li><a href="#en-5">Automatic renewal</a></li>
+      <li><a href="#en-6">Cancellation</a></li>
+      <li><a href="#en-7">Refunds</a></li>
+      <li><a href="#en-8">License and restrictions</a></li>
+      <li><a href="#en-9">Intellectual property and third-party content</a></li>
+      <li><a href="#en-10">Recitation accuracy and automatic speech recognition</a></li>
+      <li><a href="#en-11">External services and availability</a></li>
+      <li><a href="#en-12">Your data</a></li>
+      <li><a href="#en-13">Disclaimer of warranties</a></li>
+      <li><a href="#en-14">Limitation of liability</a></li>
+      <li><a href="#en-15">Ending your use</a></li>
+      <li><a href="#en-16">Changes to these terms</a></li>
+      <li><a href="#en-17">Governing law and disputes</a></li>
+      <li><a href="#en-18">General</a></li>
+      <li><a href="#en-19">Contact and complaints</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="en-1"><span class="n">1.</span>Who we are and accepting these terms</h2>
+  <p>Musammi (<span lang="ar" dir="rtl">مُسمِّع</span>) is an app for reading the Mushaf and reciting memorized Quran, on Android and iOS. It is developed by <strong>Omar Alharbi</strong>, an individual developer in Saudi Arabia. In these terms, "we" means the developer and "you" means the app's user.</p>
+  <ul>
+    <li>By downloading or using the app, you agree to these terms. If you don't agree, don't use it.</li>
+    <li>These terms cover the whole app, including the Musammi Plus subscription.</li>
+    <li>The <a href="../?lang=en">privacy policy</a> is part of these terms and explains what happens to your data.</li>
+    <li><strong>On iOS:</strong> your license to use the app is governed by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard End User License Agreement</a>, and these terms add to it. Where they conflict on a licensing matter, Apple's Standard EULA applies.</li>
+    <li>Purchases are also subject to the store's terms: the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a> or the <a href="https://www.apple.com/legal/internet-services/itunes/">Apple Media Services Terms and Conditions</a>.</li>
+    <li>These terms are between you and the developer only. Neither Apple nor Google is a party to them.</li>
+  </ul>
+
+  <h2 id="en-2"><span class="n">2.</span>The app and what it offers</h2>
+  <ul>
+    <li><strong>Free:</strong> reading the Mushaf, recitation, word-mistake detection, session history, listening to reciters, search, bookmarks, learning paths and the daily reminder. These aren't part of Plus and stay outside it.</li>
+    <li><strong>Musammi Plus:</strong> an optional subscription that adds memorization and review tools: Random Examiner, Advanced Mistake Memory, Complete Memorization Coach, Comprehensive Mastery Exam, Similar Ayat Coach, Mastery Map, Recitation Coach with a Reciter, Recall Coach, My Smart Mushaf, Voice Review, Reveal Next Word and Ayah, and Home Screen Widgets (currently on Android). The Plus page in the app shows each feature and its status.</li>
+    <li><strong>No account:</strong> you don't need to create an account, and your data is stored on your device (section 12).</li>
+    <li><strong>Internet:</strong> needed for recitation, because speech recognition runs online, for listening to reciters, and for the subscription. Reading and history work without it.</li>
+    <li>We may develop the app and add, change or remove features in updates.</li>
+  </ul>
+
+  <h2 id="en-3"><span class="n">3.</span>Eligibility and use by minors</h2>
+  <ul>
+    <li>The app is for ages 13 and older and isn't directed at children under 13.</li>
+    <li><strong>Ages 13 to 17:</strong> this covers anyone under the age of majority in their country; in Saudi Arabia that is 18 Hijri years. They use the app with their guardian's consent, and the guardian accepts these terms on their behalf.</li>
+    <li>Before the first recitation, the app asks for explicit consent to send audio to the speech recognition service. Anyone under 18 should agree only after their guardian has agreed.</li>
+    <li><strong>Purchases:</strong> anyone under 18 should subscribe only with their guardian's permission. The owner of the store account is responsible for purchases made with it. Parents can require approval for purchases with store tools, such as Apple's Ask to Buy and Google's Family Link.</li>
+    <li>If a child under 13 uses the app, it should be with a parent's permission and supervision, and the parents accept these terms on the child's behalf (privacy policy, section 13).</li>
+  </ul>
+
+  <h2 id="en-4"><span class="n">4.</span>Musammi Plus subscription and prices</h2>
+  <ul>
+    <li><strong>Plans:</strong> monthly or yearly.</li>
+    <li><strong>Prices in Saudi Arabia:</strong> SAR 29.99 per month and SAR 199.99 per year. In other countries, the store shows a price in your currency.</li>
+    <li>The price you agree to is the one shown on the app's subscription page and then on the store's purchase confirmation sheet, before you pay. The store applies taxes according to the rules of your country.</li>
+    <li><strong>Payment:</strong> charged to your App Store or Google Play account when you confirm the purchase. The store processes the payment; your card details never reach us.</li>
+    <li><strong>Free trials and offers:</strong> if a free trial or introductory price is offered, its length, price and what happens after it are shown before you subscribe. The subscription then renews at the regular price unless you cancel.</li>
+    <li><strong>Activation:</strong> Plus features unlock when the store confirms the payment. If the payment is pending, they unlock once it's confirmed.</li>
+    <li><strong>Your subscription belongs to your store account:</strong> the app has no accounts, so your subscription is tied to your App Store or Google Play account.
+      <ul>
+        <li>On a new device or after reinstalling, use "Restore purchases" with the same account.</li>
+        <li>An App Store subscription doesn't work on Android, and a Google Play subscription doesn't work on iOS.</li>
+      </ul></li>
+    <li><strong>Offline:</strong> Plus stays available until the end of the period the app last verified, plus three days, until it can check with the store again.</li>
+  </ul>
+
+  <h2 id="en-5"><span class="n">5.</span>Automatic renewal</h2>
+  <ul>
+    <li>The subscription renews automatically at the end of each period (a month or a year), and the plan's price is charged to your store account, until you cancel.</li>
+    <li><strong>App Store:</strong> it renews unless you turn off renewal at least 24 hours before the end of the current period. The renewal is charged within the 24 hours before the period ends.</li>
+    <li><strong>Google Play:</strong> it renews at the start of the next period unless you cancel before then.</li>
+    <li><strong>Price changes:</strong> we reserve the right to change plan prices with advance notice. The store tells you about a change before it takes effect, under its rules, and asks for your consent where its rules require it. If you don't agree, you can cancel before the new price applies. The price of a period you've already paid for never changes.</li>
+    <li><strong>Failed payments:</strong> the app asks you to update your payment method in "Manage subscription", and Plus stays available during the store's grace period, if the store grants one. If payment doesn't go through, the subscription ends.</li>
+  </ul>
+
+  <h2 id="en-6"><span class="n">6.</span>Cancellation</h2>
+  <ul>
+    <li>You can cancel renewal at any time:
+      <ul>
+        <li><strong>In the app:</strong> Plus → Subscription → "Manage subscription".</li>
+        <li><strong>On iOS:</strong> Settings → your name → Subscriptions (<a href="https://support.apple.com/118428">Apple's steps</a>).</li>
+        <li><strong>On Android:</strong> in the subscriptions of your Google Play account (<a href="https://support.google.com/googleplay/answer/7018481">Google's steps</a>).</li>
+      </ul></li>
+    <li>After you cancel, renewal stops and Plus stays until the end of the paid period. The rest of that period isn't refunded, except under the store's policy or a law that requires it.</li>
+    <li>Deleting the app doesn't cancel the subscription. Cancel it in "Manage subscription" or in the store.</li>
+    <li>When the subscription ends, Plus features lock, your data stays on your device, and the features come back with it if you subscribe again. Free features stay as they are.</li>
+  </ul>
+
+  <h2 id="en-7"><span class="n">7.</span>Refunds</h2>
+  <ul>
+    <li>Payments go through Apple or Google, so refund requests follow their policies.</li>
+    <li><strong>App Store:</strong> request a refund from Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> (<a href="https://support.apple.com/118223">Apple's steps</a>). We can't refund App Store purchases ourselves.</li>
+    <li><strong>Google Play:</strong> within 48 hours of purchase, you can request a refund from Google Play, and Google decides based on the purchase (<a href="https://support.google.com/googleplay/answer/15574908">Google's policy</a>). After that, email us (section 19) with the purchase date and order number; we review each request individually and may issue a refund through Google Play.</li>
+    <li>When a subscription is refunded, Plus features lock.</li>
+    <li><strong>Right to cancel in Saudi Arabia:</strong> the E-Commerce Law gives consumers a right to cancel within seven days of contracting as long as they haven't benefited from the service, with exceptions set by the law. If you believe it applies to you, email us within that period and we'll review your request under the law. Any refund goes through the store you paid in: from us on Google Play, or through your request to Apple on the App Store.</li>
+    <li>Nothing in this section limits any right to a refund or cancellation that mandatory laws in your country give you.</li>
+  </ul>
+
+  <h2 id="en-8"><span class="n">8.</span>License and restrictions</h2>
+  <ul>
+    <li>We grant you a limited, personal, non-exclusive, non-transferable license to use the app on devices you own or control, for your personal, non-commercial purposes. On iOS, this follows the usage rules in Apple's Standard EULA.</li>
+    <li>The app is licensed, not sold. We reserve everything not expressly granted to you.</li>
+    <li><strong>You may not:</strong>
+      <ul>
+        <li>copy, modify, sell, rent or distribute the app, or create derivative works from it;</li>
+        <li>reverse engineer or decompile the app, except to the extent the law expressly allows;</li>
+        <li>bypass the subscription or access restrictions. Access IDs we give to store review teams are for them only and may not be used or shared by anyone else;</li>
+        <li>extract the Mushaf text, fonts, pages or recitation files from the app to republish them;</li>
+        <li>use the app in a way that breaks the law or harms the app, the services it connects to, or other people, or send automated requests to those services through it;</li>
+        <li>use the Mushaf text or recitations in a way that disrespects the Holy Quran.</li>
+      </ul></li>
+  </ul>
+
+  <h2 id="en-9"><span class="n">9.</span>Intellectual property and third-party content</h2>
+  <ul>
+    <li>The app, its code, its design, the name Musammi (<span lang="ar" dir="rtl">مُسمِّع</span>) and its logo belong to the developer.</li>
+    <li><strong>Mushaf text:</strong> from the <a href="https://tanzil.net">Tanzil Project</a> (Tanzil Quran Text, Uthmani script, version 1.1), under the Creative Commons Attribution 3.0 license, copied verbatim without changes as its license requires.</li>
+    <li><strong>Mushaf pages:</strong> the page images of the Madinah Mushaf (1441 AH print) use fonts from the King Fahd Glorious Quran Printing Complex, with page layout from the Quranic Universal Library (QUL). Their rights belong to their owners.</li>
+    <li><strong>Recitations:</strong> reciters' audio files are streamed from EveryAyah, and their rights belong to their owners.</li>
+    <li><strong>Other services:</strong> speech recognition by Google or Apple and subscription management by RevenueCat, each under its own terms.</li>
+    <li>These terms give you no rights in third-party content other than using it inside the app.</li>
+  </ul>
+
+  <h2 id="en-10"><span class="n">10.</span>Recitation accuracy and automatic speech recognition</h2>
+  <ul>
+    <li><strong>How it works:</strong> during recitation, your device's speech recognition service turns your voice into text online. On Android it is usually Google's service, and on iOS it is Apple's; both rely on machine learning. The app then compares that text with the Mushaf's words on your device by text matching, not with an AI model of its own (privacy policy, section 4).</li>
+    <li><strong>What it detects:</strong> word mistakes, meaning a different or skipped word. It doesn't assess letters, vowel marks or tajweed rules.</li>
+    <li><strong>It can be wrong:</strong> it may miss a mistake or count a correct word as a mistake. This depends on the voice and its speed, background noise, the microphone, the connection and the recognition service's accuracy. When it can't make out a word, it marks it "not heard clearly" and doesn't count it as a mistake.</li>
+    <li><strong>An aid, not a teacher:</strong> Musammi helps you review; it doesn't replace a qualified teacher or a certified sheikh. Session results, exam results and the Mastery Map are approximate indicators, not a memorization certificate or an ijazah.</li>
+    <li>When in doubt about a word or a passage, check a verified printed Mushaf or ask a teacher.</li>
+    <li><strong>Mushaf text:</strong> it comes from verified sources and is checked with digital fingerprints and automated tests; the app never generates ayah text. If you see an error in the text or in how a page is displayed, email us so we can fix it.</li>
+  </ul>
+
+  <h2 id="en-11"><span class="n">11.</span>External services and availability</h2>
+  <ul>
+    <li>Recitation, listening and the subscription rely on services we don't control: your device's speech recognition service, EveryAyah, RevenueCat and the store.</li>
+    <li>These services may stop, change or be temporarily unavailable, so we don't guarantee the app will work without interruption or errors.</li>
+    <li>We release updates to fix bugs and to stay compatible with operating systems and stores. Some features may need an update to keep working.</li>
+    <li>If we stop offering Plus, we'll stop new subscriptions and renewals, and your subscription stays until the end of its paid period.</li>
+  </ul>
+
+  <h2 id="en-12"><span class="n">12.</span>Your data</h2>
+  <ul>
+    <li>The <a href="../?lang=en">privacy policy</a> explains what is collected, what is sent and to whom.</li>
+    <li>Your data is on your device, and we keep no copy of it. Make a backup when you need one, with "Backup (file)" in Settings.</li>
+    <li>Deleting the app, or "Delete all local data" in Settings, deletes your data permanently, and we can't recover it.</li>
+  </ul>
+
+  <h2 id="en-13"><span class="n">13.</span>Disclaimer of warranties</h2>
+  <p>We provide the app "as is" and "as available", to the extent the law allows. We don't guarantee that it will be free of errors, suit a particular purpose, or always give accurate recognition results. This section doesn't affect any warranty or right that can't be excluded by law.</p>
+
+  <h2 id="en-14"><span class="n">14.</span>Limitation of liability</h2>
+  <ul>
+    <li>To the extent the law allows, we aren't liable for:
+      <ul>
+        <li>indirect or consequential damages, such as lost profits;</li>
+        <li>loss of data stored on your device, such as from deleting the app or damage to the device;</li>
+        <li>relying on recognition or exam results without checking a Mushaf or a teacher;</li>
+        <li>outages or errors of external services (section 11).</li>
+      </ul></li>
+    <li>In any case, our liability won't exceed what you paid for Musammi Plus in the twelve months before the claim.</li>
+    <li>This section doesn't exclude or limit our liability for fraud or gross negligence, or for harmful acts (tort), or any liability that can't be excluded or limited by law.</li>
+  </ul>
+
+  <h2 id="en-15"><span class="n">15.</span>Ending your use</h2>
+  <ul>
+    <li>You can stop using the app at any time by deleting it. Cancelling the subscription is separate (section 6).</li>
+    <li>Your license ends if you materially breach these terms, for example by bypassing the subscription, and you must then stop using the app.</li>
+    <li>Provisions that by their nature should survive the end of the license, such as intellectual property, limitation of liability and governing law, survive it.</li>
+  </ul>
+
+  <h2 id="en-16"><span class="n">16.</span>Changes to these terms</h2>
+  <ul>
+    <li>We may change these terms when the app, the services or the law change. We'll publish the new version on this page with its "last updated" date.</li>
+    <li>For a material change, such as one that affects your subscription, we'll mention it in the app's release notes in the store a reasonable time before it takes effect.</li>
+    <li>Continuing to use the app after a change takes effect means you accept it. If you don't agree, stop using the app and cancel your subscription.</li>
+    <li>A change never alters the price of a period you've already paid for.</li>
+  </ul>
+
+  <h2 id="en-17"><span class="n">17.</span>Governing law and disputes</h2>
+  <ul>
+    <li>These terms are governed by the laws of the Kingdom of Saudi Arabia.</li>
+    <li>If a dispute arises, email us first (section 19), and we'll try to settle it amicably within 30 days of your message.</li>
+    <li>If it isn't settled, the competent courts of the Kingdom of Saudi Arabia have jurisdiction.</li>
+    <li>This section doesn't take away protections that mandatory laws in your country of residence give you.</li>
+  </ul>
+
+  <h2 id="en-18"><span class="n">18.</span>General</h2>
+  <ul>
+    <li>These terms, together with the privacy policy, the store's terms and, on iOS, Apple's Standard EULA, are the entire agreement between you and us about the app.</li>
+    <li>If any provision is found invalid, the others remain in effect.</li>
+    <li>Not enforcing a provision at some point doesn't waive it.</li>
+    <li>You may not transfer your rights under these terms to anyone else.</li>
+    <li>These terms are in Arabic and English. If the two differ, the Arabic text prevails.</li>
+  </ul>
+
+  <h2 id="en-19"><span class="n">19.</span>Contact and complaints</h2>
+  <div class="contact">
+    <p><strong>Omar Alharbi</strong>, individual developer, Riyadh, Saudi Arabia</p>
+    <p>Email: <a href="mailto:user.ofh@gmail.com">user.ofh@gmail.com</a></p>
+    <p class="note">For questions about these terms or the subscription, Google Play refund requests after 48 hours, and reporting an error in the Mushaf text.</p>
+    <p><strong>Complaints:</strong> email us with "Complaint" in the subject, describing the problem and when it happened. We reply within 3 business days.</p>
+  </div>
+</article>
+</main>
+
+<footer>
+  <p lang="ar" dir="rtl"><a href="../?lang=ar">سياسة الخصوصية</a> · هذه الصفحة لا تستعمل ملفات تعريف الارتباط ولا أدوات تتبّع، وتستضيفها GitHub Pages.</p>
+  <p lang="en" dir="ltr"><a href="../?lang=en">Privacy policy</a> · This page uses no cookies or tracking, and is hosted on GitHub Pages.</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  var titles = { ar: 'شروط الاستخدام | مُسمِّع', en: 'Terms of Use | Musammi' };
+
+  function setLang(lang, remember) {
+    if (lang !== 'ar' && lang !== 'en') lang = 'ar';
+    document.getElementById('ar').hidden = lang !== 'ar';
+    document.getElementById('en').hidden = lang !== 'en';
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = titles[lang];
+    var buttons = document.querySelectorAll('[data-lang]');
+    for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-lang') === lang));
+    var footer = document.querySelectorAll('footer p');
+    for (var j = 0; j < footer.length; j++) footer[j].hidden = footer[j].lang !== lang;
+    if (remember) store.set('lang', lang);
+  }
+
+  var params = new URLSearchParams(location.search);
+  var hash = location.hash.slice(1, 3);
+  var preferred = params.get('lang') || (hash === 'ar' || hash === 'en' ? hash : null) || store.get('lang') ||
+    ((navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en');
+  setLang(preferred, false);
+
+  var langButtons = document.querySelectorAll('[data-lang]');
+  for (var k = 0; k < langButtons.length; k++) {
+    langButtons[k].addEventListener('click', function () {
+      setLang(this.getAttribute('data-lang'), true);
+      window.scrollTo(0, 0);
+    });
+  }
+
+  var saved = store.get('theme');
+  if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  document.getElementById('theme').addEventListener('click', function () {
+    var current = root.getAttribute('data-theme') ||
+      (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    store.set('theme', next);
+  });
+})();
+</script>
+</body>
+</html>
