@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حذف البيانات | مُسمِّع · Musammi Data Deletion</title>
+<meta name="description" content="طلب حذف بيانات مستخدمي تطبيق مُسمِّع (Musammi) · How to request deletion of your data in the Musammi app.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23174C42'/%3E%3Cpath d='M18 42V22l14 10 14-10v20' fill='none' stroke='%23FAF8F3' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #faf8f3;
+    --surface: #ffffff;
+    --surface-muted: #f1ede3;
+    --text: #1d2321;
+    --muted: #5d6662;
+    --border: #e3ddd0;
+    --primary: #174c42;
+    --primary-soft: #e3efe9;
+    --link: #17614f;
+    --shadow: 0 1px 2px rgba(23, 76, 66, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101413;
+      --surface: #171d1b;
+      --surface-muted: #1f2724;
+      --text: #e9eeec;
+      --muted: #a5b0ac;
+      --border: #2b3532;
+      --primary: #7cc4ad;
+      --primary-soft: #1d3a32;
+      --link: #8fd3bd;
+      --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101413;
+    --surface: #171d1b;
+    --surface-muted: #1f2724;
+    --text: #e9eeec;
+    --muted: #a5b0ac;
+    --border: #2b3532;
+    --primary: #7cc4ad;
+    --primary-soft: #1d3a32;
+    --link: #8fd3bd;
+    --shadow: none;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "IBM Plex Sans Arabic", "Segoe UI", system-ui, -apple-system, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+  [lang="en"] { line-height: 1.7; }
+  .bar {
+    position: sticky; top: 0; z-index: 2;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .bar-inner {
+    max-width: 860px; margin: 0 auto; padding: 10px 16px;
+    display: flex; align-items: center; gap: 12px; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 8px; background: var(--primary);
+    display: grid; place-items: center; color: var(--bg); font-size: 15px; flex: none;
+  }
+  .brand-name { white-space: nowrap; }
+  .controls { display: flex; gap: 6px; flex-wrap: nowrap; }
+  @media (max-width: 480px) {
+    .brand-en { display: none; }
+    .controls button { padding: 8px 10px; }
+  }
+  .controls button {
+    font: inherit; font-size: 14px; line-height: 1; cursor: pointer;
+    padding: 9px 12px; min-height: 38px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  }
+  .controls button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 8px 16px 48px; }
+  article + article { border-top: 1px dashed var(--border); margin-top: 40px; padding-top: 8px; }
+  html.js article[hidden] { display: none; }
+  h1 { font-size: 1.75rem; line-height: 1.35; margin: 28px 0 4px; color: var(--primary); }
+  h2 { font-size: 1.2rem; line-height: 1.45; margin: 34px 0 8px; scroll-margin-top: 72px; }
+  h2 .n { color: var(--primary); margin-inline-end: 6px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-inline-start: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); font-size: 0.93rem; margin-bottom: 18px; }
+  .summary {
+    background: var(--primary-soft); border: 1px solid var(--border); border-radius: 16px;
+    padding: 14px 18px; box-shadow: var(--shadow);
+  }
+  .summary h2 { margin-top: 4px; }
+  .summary ul { margin-bottom: 4px; }
+  nav.toc {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    padding: 12px 18px; margin: 18px 0 8px; box-shadow: var(--shadow);
+  }
+  nav.toc strong { display: block; margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-inline-start: 22px; columns: 2; column-gap: 28px; font-size: 0.95rem; }
+  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
+  .table-wrap { overflow-x: auto; margin: 8px 0 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; min-width: 560px; }
+  th, td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  .note { color: var(--muted); font-size: 0.93rem; }
+  .contact {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 12px 18px;
+  }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.88rem; }
+  bdi, .ltr { unicode-bidi: isolate; }
+  ol.steps { padding-inline-start: 24px; margin-bottom: 10px; }
+  ol.steps li { margin: 8px 0; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">م</span><span class="brand-name"><span lang="ar">مُسمِّع</span><span class="brand-en" lang="en"> · Musammi</span></span></div>
+    <div class="controls" role="group" aria-label="Language and theme · اللغة والمظهر">
+      <button type="button" data-lang="ar" aria-pressed="true" lang="ar">العربية</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" id="theme" aria-label="Toggle dark mode · الوضع الليلي">◐</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================== العربية ===================== -->
+<article id="ar" lang="ar" dir="rtl">
+  <h1>طلب حذف بيانات مُسمِّع</h1>
+  <p class="meta">آخر تحديث: 30 نوفمبر 2026</p>
+  <p>هذه الصفحة لمستخدمي تطبيق «مُسمِّع» (<span class="ltr">Musammi</span>) على Google Play وApp Store، من المطوّر <strong>عمر الحربي</strong>. لا يوجد حساب في التطبيق، فطلب الحذف لا يحتاج إلى تسجيل دخول ولا إلى أي بيانات منك غير ما يأتي.</p>
+
+  <section class="summary" aria-labelledby="ar-steps">
+    <h2 id="ar-steps">خطوات طلب الحذف</h2>
+    <ol class="steps">
+      <li><strong>احذف بيانات جهازك:</strong> في التطبيق: الإعدادات ← البيانات المحلية ← «حذف جميع البيانات المحلية» ← «حذف». يُحذف كل ما على جهازك فورًا، ويُستبدل معرّف الاشتراك بمعرّف جديد.</li>
+      <li><strong>أرسل طلب حذف سجلّك لدى RevenueCat:</strong> بعد الحذف يعرض التطبيق «أرسل طلب الحذف»، فتُفتح رسالة جاهزة إلى بريدنا فيها معرّفك السابق. أرسلها كما هي.</li>
+      <li><strong>أو راسلنا مباشرة</strong> على <a href="mailto:user.ofh@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B0%D9%81%20%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA" class="ltr" dir="ltr">user.ofh@gmail.com</a> بعنوان «طلب حذف بيانات»، ومعك أحد هذين: المعرّف السابق من الرسالة الجاهزة، أو رقم الطلب من إيصال الشراء (يبدأ في Google Play بـ <span class="ltr">GPA.</span>).</li>
+      <li><strong>إن كان لك اشتراك فعّال</strong> لا تريد تجديده، فألغِه من حسابك في المتجر. فالحذف لا يلغي الاشتراك.</li>
+    </ol>
+    <p>نحذف السجلّ من RevenueCat، ونؤكد لك ذلك بالبريد.</p>
+  </section>
+
+  <h2 id="ar-1"><span class="n">1.</span>البيانات التي تُحذف</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>البيانات</th><th>مكانها</th><th>كيف تُحذف</th><th>متى</th></tr></thead>
+      <tbody>
+        <tr><td>سجل التسميع والأخطاء، والعلامات، والملاحظات، وخطط الحفظ والمراجعة، وبيانات بلس، والإعدادات</td><td>جهازك</td><td>«حذف جميع البيانات المحلية»، أو حذف التطبيق</td><td>فورًا</td></tr>
+        <tr><td>معرّف الاشتراك المحفوظ في التطبيق</td><td>جهازك</td><td>يُستبدل بمعرّف جديد مع «حذف جميع البيانات المحلية»، فلا يستعمل التطبيق السابق بعد ذلك</td><td>فورًا (أو عند الاتصال بالإنترنت)</td></tr>
+        <tr><td>سجلّ اشتراكك لدى RevenueCat: المعرّف السابق، وبيانات الشراء، والمعلومات التقنية عن الجهاز، والدولة، وأحداث «إدارة الاشتراك»</td><td>خوادم RevenueCat</td><td>نحذف العميل من لوحة RevenueCat بطلبك</td><td>بعد طلبك، ونؤكد لك حين يتم</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="ar-2"><span class="n">2.</span>البيانات التي قد تبقى، وسبب بقائها ومدته</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>البيانات</th><th>لماذا تبقى</th><th>إلى متى</th></tr></thead>
+      <tbody>
+        <tr><td>سجل الشراء لدى Google Play أو App Store</td><td>المتجر هو البائع، ويحفظ معاملاته وفق سياسته، ولا نستطيع حذفها</td><td>بحسب سياسة المتجر. تديرها من حسابك لديه</td></tr>
+        <tr><td>اشتراك فعّال بعد الحذف</td><td>يُنقل إلى معرّفك الجديد من حسابك في المتجر ليبقى اشتراكك يعمل، ومعه سجل شراء هذا الحساب</td><td>ما دمت مشتركًا. ألغِ الاشتراك ثم كرّر الخطوات لحذفه</td></tr>
+        <tr><td>النسخ الاحتياطية لدى RevenueCat</td><td>قد تبقى نسخة من السجلّ في نسخها الاحتياطية بعد حذفه</td><td>بحسب جدول النسخ الاحتياطي لديها. ولا تذكر RevenueCat مدة محددة لحذف عميل واحد</td></tr>
+        <tr><td>رسالتك إلينا وردّنا عليها</td><td>لمتابعة طلبك وإثبات تنفيذه</td><td>تبقى في بريدنا، ويمكنك أن تطلب حذفها في رسالتك نفسها</td></tr>
+        <tr><td>نسخ جهازك الاحتياطية (Google في أندرويد، وiCloud في iOS)</td><td>يديرها حسابك لدى Google أو Apple، لا نحن. ونسخ أندرويد لا تشمل معرّف الاشتراك</td><td>بحسب إعداداتك، وتحذفها من حسابك</td></tr>
+        <tr><td>صوت التسميع</td><td>التطبيق لا يحفظه. لكن خدمة التعرف على الكلام لدى Google أو Apple قد تحفظه بحسب إعدادات حسابك (مثل «نشاط الصوت» في حساب Google)</td><td>بحسب إعداداتك لديهما. <a href="https://support.google.com/websearch/answer/6030020?hl=ar">إدارة نشاط الصوت في Google</a></td></tr>
+        <tr><td>سجلّ RevenueCat لمن حذف التطبيق دون أن يرسل معرّفه، ولم يشترك قط</td><td>فيه معرّف عشوائي ومعلومات الجهاز التقنية والدولة، بلا اسم ولا بريد، فلا نستطيع الوصول إليه من دون المعرّف</td><td>ما دامت خدمة RevenueCat مستعملة في التطبيق</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="ar-3"><span class="n">3.</span>ما لا نحتفظ به أصلًا</h2>
+  <ul>
+    <li>لا حساب، ولا اسم ولا رقم هاتف، ولا بريد إلا إن راسلتنا.</li>
+    <li>سجل حفظك وأخطاؤك على جهازك وحده، ولا يُرسل إلى أي خادم.</li>
+    <li>لا يحفظ التطبيق تسجيلات صوتك.</li>
+  </ul>
+
+  <h2 id="ar-4"><span class="n">4.</span>التواصل</h2>
+  <div class="contact">
+    <p><strong>عمر الحربي</strong>، مطوّر فرد، الرياض، المملكة العربية السعودية</p>
+    <p>البريد: <a href="mailto:user.ofh@gmail.com" class="ltr" dir="ltr">user.ofh@gmail.com</a></p>
+    <p class="note">اكتب في العنوان «طلب حذف بيانات»، وأرفق المعرّف السابق أو رقم الطلب. للمزيد: <a href="../?lang=ar#ar-11">سياسة الخصوصية، القسم 11</a>، و<a href="../terms/?lang=ar">شروط الاستخدام</a>.</p>
+  </div>
+</article>
+
+<!-- ===================== English ===================== -->
+<article id="en" lang="en" dir="ltr">
+  <h1>Musammi data deletion request</h1>
+  <p class="meta">Last updated: November 30, 2026</p>
+  <p>This page is for users of the Musammi (<span lang="ar" dir="rtl">مُسمِّع</span>) app on Google Play and the App Store, by the developer <strong>Omar Alharbi</strong>. The app has no accounts, so a deletion request needs no sign-in and no information from you beyond what's described below.</p>
+
+  <section class="summary" aria-labelledby="en-steps">
+    <h2 id="en-steps">How to request deletion</h2>
+    <ol class="steps">
+      <li><strong>Delete the data on your device:</strong> in the app, go to Settings → Local data → "Delete all local data" → "Delete". Everything on your device is deleted at once, and your subscription ID is replaced with a new one.</li>
+      <li><strong>Send a request to delete your record at RevenueCat:</strong> after the deletion, the app offers "Send deletion request", which opens a ready-made email to us with your previous ID. Send it as is.</li>
+      <li><strong>Or email us directly</strong> at <a href="mailto:user.ofh@gmail.com?subject=Data%20deletion%20request">user.ofh@gmail.com</a> with the subject "Data deletion request" and one of: the previous ID from the ready-made email, or the order number from your purchase receipt (on Google Play it starts with GPA.).</li>
+      <li><strong>If you have an active subscription</strong> you don't want to renew, cancel it in your store account. Deletion doesn't cancel a subscription.</li>
+    </ol>
+    <p>We delete the record at RevenueCat and confirm by email.</p>
+  </section>
+
+  <h2 id="en-1"><span class="n">1.</span>Data that is deleted</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Data</th><th>Where</th><th>How it's deleted</th><th>When</th></tr></thead>
+      <tbody>
+        <tr><td>Recitation history and mistakes, bookmarks, notes, memorization and review plans, Plus data, and settings</td><td>Your device</td><td>"Delete all local data", or uninstalling the app</td><td>Immediately</td></tr>
+        <tr><td>The subscription ID stored in the app</td><td>Your device</td><td>Replaced with a new one by "Delete all local data", so the app no longer uses the previous one</td><td>Immediately (or when you're back online)</td></tr>
+        <tr><td>Your subscription record at RevenueCat: the previous ID, purchase data, technical device information, country, and "Manage subscription" events</td><td>RevenueCat's servers</td><td>We delete the customer in the RevenueCat dashboard at your request</td><td>After your request; we confirm when it's done</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="en-2"><span class="n">2.</span>Data that may be kept, why, and for how long</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Data</th><th>Why it's kept</th><th>For how long</th></tr></thead>
+      <tbody>
+        <tr><td>Purchase records at Google Play or the App Store</td><td>The store is the seller and keeps its transactions under its own policy; we can't delete them</td><td>Per the store's policy; you manage them in your account with the store</td></tr>
+        <tr><td>An active subscription after deletion</td><td>It moves from your store account to your new ID so your subscription keeps working, together with that account's purchase history</td><td>While you're subscribed. Cancel the subscription, then repeat the steps to delete it</td></tr>
+        <tr><td>Backups at RevenueCat</td><td>A copy of the record may remain in its backups after deletion</td><td>Per its backup schedule. RevenueCat doesn't state a fixed period for deleting a single customer</td></tr>
+        <tr><td>Your email to us and our reply</td><td>To follow up on your request and show it was completed</td><td>It stays in our mailbox; you can ask us to delete it in the same email</td></tr>
+        <tr><td>Your device's backups (Google on Android, iCloud on iOS)</td><td>Managed by your Google or Apple account, not by us. Android backups don't include the subscription ID</td><td>Per your settings; you delete them from your account</td></tr>
+        <tr><td>Recitation audio</td><td>The app doesn't save it. Google's or Apple's speech recognition service may keep it depending on your account settings (such as "Voice & Audio Activity" in your Google Account)</td><td>Per your settings with them. <a href="https://support.google.com/websearch/answer/6030020">Manage voice activity in Google</a></td></tr>
+        <tr><td>A RevenueCat record of someone who uninstalled the app without sending their ID and never subscribed</td><td>It holds a random ID, technical device information and country, with no name or email, so we can't find it without the ID</td><td>As long as the app uses RevenueCat</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="en-3"><span class="n">3.</span>What we never keep</h2>
+  <ul>
+    <li>No account, name or phone number, and no email unless you write to us.</li>
+    <li>Your memorization history and mistakes stay on your device and are never sent to any server.</li>
+    <li>The app doesn't save recordings of your voice.</li>
+  </ul>
+
+  <h2 id="en-4"><span class="n">4.</span>Contact</h2>
+  <div class="contact">
+    <p><strong>Omar Alharbi</strong>, individual developer, Riyadh, Saudi Arabia</p>
+    <p>Email: <a href="mailto:user.ofh@gmail.com">user.ofh@gmail.com</a></p>
+    <p class="note">Use the subject "Data deletion request" and include the previous ID or the order number. More: <a href="../?lang=en#en-11">privacy policy, section 11</a>, and the <a href="../terms/?lang=en">terms of use</a>.</p>
+  </div>
+</article>
+</main>
+
+<footer>
+  <p lang="ar" dir="rtl"><a href="../?lang=ar">سياسة الخصوصية</a> · <a href="../terms/?lang=ar">شروط الاستخدام</a> · هذه الصفحة لا تستعمل ملفات تعريف الارتباط ولا أدوات تتبّع، وتستضيفها GitHub Pages.</p>
+  <p lang="en" dir="ltr"><a href="../?lang=en">Privacy policy</a> · <a href="../terms/?lang=en">Terms of use</a> · This page uses no cookies or tracking, and is hosted on GitHub Pages.</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  var titles = { ar: 'حذف البيانات | مُسمِّع', en: 'Data Deletion | Musammi' };
+
+  function setLang(lang, remember) {
+    if (lang !== 'ar' && lang !== 'en') lang = 'ar';
+    document.getElementById('ar').hidden = lang !== 'ar';
+    document.getElementById('en').hidden = lang !== 'en';
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = titles[lang];
+    var buttons = document.querySelectorAll('[data-lang]');
+    for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-lang') === lang));
+    var footer = document.querySelectorAll('footer p');
+    for (var j = 0; j < footer.length; j++) footer[j].hidden = footer[j].lang !== lang;
+    if (remember) store.set('lang', lang);
+  }
+
+  var params = new URLSearchParams(location.search);
+  var hash = location.hash.slice(1, 3);
+  var preferred = params.get('lang') || (hash === 'ar' || hash === 'en' ? hash : null) || store.get('lang') ||
+    ((navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en');
+  setLang(preferred, false);
+
+  var langButtons = document.querySelectorAll('[data-lang]');
+  for (var k = 0; k < langButtons.length; k++) {
+    langButtons[k].addEventListener('click', function () {
+      setLang(this.getAttribute('data-lang'), true);
+      window.scrollTo(0, 0);
+    });
+  }
+
+  var saved = store.get('theme');
+  if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  document.getElementById('theme').addEventListener('click', function () {
+    var current = root.getAttribute('data-theme') ||
+      (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    store.set('theme', next);
+  });
+})();
+</script>
+</body>
+</html>
