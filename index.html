@@ -245,7 +245,7 @@
     <li>تدير الاشتراكَ شركةُ RevenueCat, Inc.:
       <ul>
         <li>تنشئ مكتبتها في التطبيق معرّفًا مجهولًا لك، يظهر في «إدارة الاشتراك».</li>
-        <li>تتلقى بيانات الشراء من المتجر وتتحقق منها: المنتج، وتواريخ الشراء والتجديد والانتهاء، ومعرّفات المعاملات وإثباتها.</li>
+        <li>تتلقى بيانات الشراء من المتجر وتتحقق منها لديه، فلا تُفتح ميزات بلس إلا بشراء صحيح: المنتج، وتواريخ الشراء والتجديد والانتهاء، ومعرّفات المعاملات وإثباتها. وتراقب RevenueCat خدماتها لكشف إساءة استعمالها.</li>
         <li>قد تتلقى معلومات تقنية مثل نوع الجهاز ونظام التشغيل وإصدار التطبيق ودولة المتجر وعنوان IP.</li>
         <li>في iOS ترسل مكتبتها أيضًا مع طلباتها «معرّف الجهاز الخاص بالمطوّر» (IDFV)، وهو معرّف يخص تطبيقات المطوّر على جهازك، وليس معرّف الإعلانات.</li>
         <li>حين تفتح «إدارة الاشتراك» تُرسل إليها أحداث استعمال لتلك الشاشة: فتحها، وسبب الإلغاء إن اخترته في استبيانها. ومع كل حدث: المعرّف المجهول، ووقته، ولغة الجهاز، والوضع الليلي.</li>
@@ -292,6 +292,7 @@
     <li>لا يوجد حساب لحذفه.</li>
     <li><strong>من التطبيق:</strong> الإعدادات ← البيانات المحلية ← «حذف سجل الحفظ» أو «حذف جميع البيانات المحلية». أو احذف التطبيق من جهازك.</li>
     <li><strong>بيانات اشتراكك لدى RevenueCat:</strong> راسلنا (القسم 15) مع المعرّف المجهول الظاهر في «إدارة الاشتراك»، أو رقم الطلب من إيصال الشراء من المتجر، فنحذف سجلّك ونؤكد لك ذلك. ألغِ الاشتراك من المتجر أولًا إن كان فعّالًا؛ فالحذف لا يلغيه.</li>
+    <li><strong>لكي يكون الحذف تامًّا:</strong> «حذف جميع البيانات المحلية» لا يغيّر المعرّف المجهول. فإن بقي التطبيق مثبّتًا بعد حذف سجلّك، أنشأ عند تشغيله سجلًّا جديدًا فارغًا بالمعرّف نفسه. فاحذف التطبيق أو امسح بياناته من إعدادات الجهاز. وقد تعيد نسخ أندرويد الاحتياطية بيانات التطبيق ومعرّفه إن أعدت تثبيته.</li>
     <li><strong>سجلات الشراء لدى Apple أو Google:</strong> تُدار من حسابك لديهما.</li>
   </ul>
 
@@ -459,7 +460,7 @@
     <li>The subscription is managed by RevenueCat, Inc.:
       <ul>
         <li>Its library in the app creates an anonymous ID for you, shown in "Manage subscription".</li>
-        <li>It receives and verifies purchase data from the store: the product; purchase, renewal and expiry dates; and transaction identifiers and proof of purchase.</li>
+        <li>It receives purchase data from the store and verifies it with the store, so Plus unlocks only for a genuine purchase: the product; purchase, renewal and expiry dates; and transaction identifiers and proof of purchase. RevenueCat also monitors its services to detect abuse.</li>
         <li>It may receive technical information such as device type, operating system, app version, store country and IP address.</li>
         <li>On iOS, its library also sends the "identifier for vendor" (IDFV) with its requests. This identifier is specific to the developer's apps on your device; it isn't the advertising identifier.</li>
         <li>When you open "Manage subscription", it receives usage events for that screen: that you opened it, and your cancellation reason if you pick one in its survey. Each event includes the anonymous ID, its time, the device language and whether dark mode is on.</li>
@@ -506,6 +507,7 @@
     <li>There is no account to delete.</li>
     <li><strong>In the app:</strong> Settings → Local data → "Delete recitation history" or "Delete all local data". Or uninstall the app.</li>
     <li><strong>Your subscription data at RevenueCat:</strong> email us (section 15) with the anonymous ID shown in "Manage subscription", or the order number from your store receipt. We'll delete your record and confirm. Cancel an active subscription in the store first; deletion doesn't cancel it.</li>
+    <li><strong>For a complete deletion:</strong> "Delete all local data" doesn't change the anonymous ID. If the app stays installed after your record is deleted, it creates a new, empty record with the same ID when it next runs. So uninstall the app or clear its storage in your device settings. Android backups may restore the app's data and this ID if you reinstall it.</li>
     <li><strong>Purchase records at Apple or Google</strong> are managed from your account with them.</li>
   </ul>
 
