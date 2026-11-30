@@ -186,7 +186,7 @@
     <li>لا نبيع البيانات، ولا نشاركها لأغراض إعلانية.</li>
     <li><strong>معرّفات الجهاز والتطبيق:</strong>
       <ul>
-        <li>معرّف مجهول تنشئه مكتبة RevenueCat ويُحفظ في التطبيق، ويظهر في «إدارة الاشتراك».</li>
+        <li>معرّف اشتراك عشوائي مجهول ينشئه التطبيق ويحفظه (يبدأ بـ <span class="ltr">msm_</span>)، ويُستبدل بمعرّف جديد حين تحذف جميع بياناتك.</li>
         <li>في iOS ترسل RevenueCat مع طلباتها «معرّف الجهاز الخاص بالمطوّر» (IDFV)، وحالة إذن التتبع (ATT) دون أن يطلب التطبيق هذا الإذن.</li>
         <li>وفي النظامين تصل إلى RevenueCat معلومات تقنية: طراز الجهاز، وإصدار النظام، ولغة الجهاز، ودولة المتجر، وإصدار التطبيق.</li>
         <li>لا يجمع التطبيق معرّف الإعلانات (IDFA أو معرّف إعلانات Google)، ولا Android ID، ولا IMEI، ولا عنوان MAC، ولا يطلب إذن الإعلانات.</li>
@@ -234,7 +234,7 @@
   <ul>
     <li>يُخزَّن كل ما سبق في قاعدة بيانات داخل مساحة التطبيق الخاصة على جهازك.</li>
     <li>لا يملك مُسمِّع تخزينًا سحابيًّا، ولا يزامن بياناتك مع أي خادم.</li>
-    <li><strong>النسخ الاحتياطي في نظام جهازك:</strong> قد يشمل نسخ جهازك الاحتياطي (iCloud في iOS، والنسخ الاحتياطي في Google على أندرويد) بيانات التطبيق، بحسب إعدادات جهازك وحسابك. تديره Apple أو Google وفق سياستيهما.</li>
+    <li><strong>النسخ الاحتياطي في نظام جهازك:</strong> قد يشمل نسخ جهازك الاحتياطي (iCloud في iOS، والنسخ الاحتياطي في Google على أندرويد) بيانات التطبيق، بحسب إعدادات جهازك وحسابك. تديره Apple أو Google وفق سياستيهما. ولا يشمل نسخ أندرويد الاحتياطي معرّف الاشتراك.</li>
     <li><strong>«نسخة احتياطية (ملف)»:</strong> تصدير يدوي تبدؤه أنت من الإعدادات. ينشئ ملف JSON غير مشفّر بسجلك وعلاماتك وإعداداتك، ترسله أنت إلى حيث تختار. انتبه لمن تشاركه معه.</li>
     <li>التذكير اليومي إشعار محلي يجدوله جهازك ولا يمر بأي خادم. وأدوات الشاشة الرئيسية في أندرويد تُعرض من بيانات جهازك.</li>
   </ul>
@@ -244,7 +244,7 @@
     <li>«مُسمِّع بلس» اشتراك شهري أو سنوي يتجدد تلقائيًّا، يُشترى عبر App Store أو Google Play. يعالج المتجر الدفع، ولا تصل إلينا بيانات بطاقتك ولا حسابك في المتجر.</li>
     <li>تدير الاشتراكَ شركةُ RevenueCat, Inc.:
       <ul>
-        <li>تنشئ مكتبتها في التطبيق معرّفًا مجهولًا لك، يظهر في «إدارة الاشتراك».</li>
+        <li>يتعامل التطبيق معها بمعرّف الاشتراك المجهول الذي ينشئه لك (القسم 2).</li>
         <li>تتلقى بيانات الشراء من المتجر وتتحقق منها لديه، فلا تُفتح ميزات بلس إلا بشراء صحيح: المنتج، وتواريخ الشراء والتجديد والانتهاء، ومعرّفات المعاملات وإثباتها. وتراقب RevenueCat خدماتها لكشف إساءة استعمالها.</li>
         <li>قد تتلقى معلومات تقنية مثل نوع الجهاز ونظام التشغيل وإصدار التطبيق ودولة المتجر وعنوان IP.</li>
         <li>في iOS ترسل مكتبتها أيضًا مع طلباتها «معرّف الجهاز الخاص بالمطوّر» (IDFV)، وهو معرّف يخص تطبيقات المطوّر على جهازك، وليس معرّف الإعلانات.</li>
@@ -274,6 +274,7 @@
   <h2 id="ar-9"><span class="n">9.</span>حماية البيانات وتشفيرها</h2>
   <ul>
     <li>تُحفظ البيانات في مساحة التطبيق الخاصة التي يعزلها النظام عن التطبيقات الأخرى. ويحميها تشفير التخزين في الأجهزة الحديثة حين يُضبط قفل الشاشة. لا يضيف التطبيق تشفيرًا خاصًّا لقاعدة بياناته.</li>
+    <li>يتحقق التطبيق من توقيع بيانات الاشتراك الواردة من RevenueCat، فلا تُفتح ميزات بلس ببيانات عُدّلت في الطريق.</li>
     <li>الاتصال بـ RevenueCat وEveryAyah مشفّر (HTTPS)، واتصال خدمة التعرف على الكلام تديره Google أو Apple.</li>
     <li>«وضع الخصوصية» في الإعدادات يمنع لقطات الشاشة، ويخفي تقدّمك وسجلّك حتى تضغط «إظهار».</li>
     <li>ملف النسخة الاحتياطية غير مشفّر، فاحفظه في مكان آمن.</li>
@@ -291,8 +292,8 @@
   <ul>
     <li>لا يوجد حساب لحذفه.</li>
     <li><strong>من التطبيق:</strong> الإعدادات ← البيانات المحلية ← «حذف سجل الحفظ» أو «حذف جميع البيانات المحلية». أو احذف التطبيق من جهازك.</li>
-    <li><strong>بيانات اشتراكك لدى RevenueCat:</strong> راسلنا (القسم 15) مع المعرّف المجهول الظاهر في «إدارة الاشتراك»، أو رقم الطلب من إيصال الشراء من المتجر، فنحذف سجلّك ونؤكد لك ذلك. ألغِ الاشتراك من المتجر أولًا إن كان فعّالًا؛ فالحذف لا يلغيه.</li>
-    <li><strong>لكي يكون الحذف تامًّا:</strong> «حذف جميع البيانات المحلية» لا يغيّر المعرّف المجهول. فإن بقي التطبيق مثبّتًا بعد حذف سجلّك، أنشأ عند تشغيله سجلًّا جديدًا فارغًا بالمعرّف نفسه. فاحذف التطبيق أو امسح بياناته من إعدادات الجهاز. وقد تعيد نسخ أندرويد الاحتياطية بيانات التطبيق ومعرّفه إن أعدت تثبيته.</li>
+    <li><strong>بيانات اشتراكك لدى RevenueCat:</strong> راسلنا (القسم 15) بالمعرّف السابق الذي يضعه التطبيق في رسالة الحذف الجاهزة بعد «حذف جميع البيانات المحلية»، أو برقم الطلب من إيصال الشراء من المتجر، فنحذف سجلّك ونؤكد لك ذلك. ألغِ الاشتراك من المتجر أولًا إن كان فعّالًا؛ فالحذف لا يلغيه.</li>
+    <li><strong>معرّف الاشتراك:</strong> «حذف جميع البيانات المحلية» يستبدل به معرّفًا جديدًا، فلا يستعمل التطبيق السابق بعد ذلك، ويُنقل اشتراكك الفعّال، إن وُجد، من حسابك في المتجر إلى الجديد. ثم يعرض عليك رسالة جاهزة بالمعرّف السابق لترسلها إلينا فنحذف سجلّه. ونسخ أندرويد الاحتياطي لا يشمل هذا المعرّف، فلا تعيده استعادة نسخة سابقة. أما في iOS فقد تعيده استعادة نسخة iCloud أُخذت قبل الحذف.</li>
     <li><strong>سجلات الشراء لدى Apple أو Google:</strong> تُدار من حسابك لديهما.</li>
   </ul>
 
@@ -401,7 +402,7 @@
     <li>We don't sell data or share it for advertising.</li>
     <li><strong>Device and app identifiers:</strong>
       <ul>
-        <li>An anonymous ID created by the RevenueCat library and stored in the app, shown in "Manage subscription".</li>
+        <li>A random anonymous subscription ID created and stored by the app (it starts with msm_). It's replaced with a new one when you delete all your data.</li>
         <li>On iOS, RevenueCat sends the "identifier for vendor" (IDFV) with its requests, and the App Tracking Transparency (ATT) status, although the app never asks for tracking permission.</li>
         <li>On both platforms, RevenueCat receives technical information: device model, operating system version, device language, store country and app version.</li>
         <li>The app doesn't collect the advertising identifier (IDFA or Google advertising ID), Android ID, IMEI or MAC address, and doesn't request the advertising ID permission.</li>
@@ -449,7 +450,7 @@
   <ul>
     <li>All of the above is kept in a database inside the app's private storage on your device.</li>
     <li>Musammi has no cloud storage and doesn't sync your data with any server.</li>
-    <li><strong>Your device's own backups:</strong> your device backup (iCloud on iOS, Google backup on Android) may include the app's data, depending on your device and account settings. Apple or Google manage these backups under their policies.</li>
+    <li><strong>Your device's own backups:</strong> your device backup (iCloud on iOS, Google backup on Android) may include the app's data, depending on your device and account settings. Apple or Google manage these backups under their policies. Android backups don't include the subscription ID.</li>
     <li><strong>"Backup (file)":</strong> a manual export you start in Settings. It creates an unencrypted JSON file with your history, bookmarks and settings, which you send wherever you choose. Be careful who you share it with.</li>
     <li>The daily reminder is a local notification scheduled by your device; it doesn't go through any server. Android home screen widgets are drawn from data on your device.</li>
   </ul>
@@ -459,7 +460,7 @@
     <li>Musammi Plus is a monthly or yearly auto-renewing subscription, bought through the App Store or Google Play. The store processes payment; your card and store account details don't reach us.</li>
     <li>The subscription is managed by RevenueCat, Inc.:
       <ul>
-        <li>Its library in the app creates an anonymous ID for you, shown in "Manage subscription".</li>
+        <li>The app uses it with the anonymous subscription ID it creates for you (section 2).</li>
         <li>It receives purchase data from the store and verifies it with the store, so Plus unlocks only for a genuine purchase: the product; purchase, renewal and expiry dates; and transaction identifiers and proof of purchase. RevenueCat also monitors its services to detect abuse.</li>
         <li>It may receive technical information such as device type, operating system, app version, store country and IP address.</li>
         <li>On iOS, its library also sends the "identifier for vendor" (IDFV) with its requests. This identifier is specific to the developer's apps on your device; it isn't the advertising identifier.</li>
@@ -489,6 +490,7 @@
   <h2 id="en-9"><span class="n">9.</span>Data protection and encryption</h2>
   <ul>
     <li>Data is kept in the app's private storage, which the operating system isolates from other apps. On modern devices it is also protected by storage encryption when a screen lock is set. The app doesn't add its own encryption to its database.</li>
+    <li>The app checks the signature of subscription data from RevenueCat, so Plus can't be unlocked by data altered on the way.</li>
     <li>Connections to RevenueCat and EveryAyah are encrypted (HTTPS). The connection to the speech recognition service is handled by Google or Apple.</li>
     <li>"Privacy mode" in Settings blocks screenshots and hides your progress and history until you tap "Show".</li>
     <li>The backup file isn't encrypted, so keep it somewhere safe.</li>
@@ -506,8 +508,8 @@
   <ul>
     <li>There is no account to delete.</li>
     <li><strong>In the app:</strong> Settings → Local data → "Delete recitation history" or "Delete all local data". Or uninstall the app.</li>
-    <li><strong>Your subscription data at RevenueCat:</strong> email us (section 15) with the anonymous ID shown in "Manage subscription", or the order number from your store receipt. We'll delete your record and confirm. Cancel an active subscription in the store first; deletion doesn't cancel it.</li>
-    <li><strong>For a complete deletion:</strong> "Delete all local data" doesn't change the anonymous ID. If the app stays installed after your record is deleted, it creates a new, empty record with the same ID when it next runs. So uninstall the app or clear its storage in your device settings. Android backups may restore the app's data and this ID if you reinstall it.</li>
+    <li><strong>Your subscription data at RevenueCat:</strong> email us (section 15) with the previous ID the app puts in its ready-made deletion email after "Delete all local data", or the order number from your store receipt. We'll delete your record and confirm. Cancel an active subscription in the store first; deletion doesn't cancel it.</li>
+    <li><strong>Subscription ID:</strong> "Delete all local data" replaces it with a new one, so the app no longer uses the previous ID, and an active subscription, if you have one, moves from your store account to the new ID. The app then offers a ready-made email with the previous ID for you to send us, so we can delete its record. Android backups don't include this ID, so restoring an earlier backup won't bring it back. On iOS, restoring an iCloud backup made before the deletion may bring it back.</li>
     <li><strong>Purchase records at Apple or Google</strong> are managed from your account with them.</li>
   </ul>
 
