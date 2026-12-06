@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدعم الفني | مُسمِّع · Musammi Support</title>
+<meta name="description" content="الدعم الفني لتطبيق مُسمِّع (Musammi) والتواصل مع المطوّر · Support and contact for the Musammi app.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23174C42'/%3E%3Cpath d='M18 42V22l14 10 14-10v20' fill='none' stroke='%23FAF8F3' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #faf8f3;
+    --surface: #ffffff;
+    --surface-muted: #f1ede3;
+    --text: #1d2321;
+    --muted: #5d6662;
+    --border: #e3ddd0;
+    --primary: #174c42;
+    --primary-soft: #e3efe9;
+    --link: #17614f;
+    --shadow: 0 1px 2px rgba(23, 76, 66, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101413;
+      --surface: #171d1b;
+      --surface-muted: #1f2724;
+      --text: #e9eeec;
+      --muted: #a5b0ac;
+      --border: #2b3532;
+      --primary: #7cc4ad;
+      --primary-soft: #1d3a32;
+      --link: #8fd3bd;
+      --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101413;
+    --surface: #171d1b;
+    --surface-muted: #1f2724;
+    --text: #e9eeec;
+    --muted: #a5b0ac;
+    --border: #2b3532;
+    --primary: #7cc4ad;
+    --primary-soft: #1d3a32;
+    --link: #8fd3bd;
+    --shadow: none;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "IBM Plex Sans Arabic", "Segoe UI", system-ui, -apple-system, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+  [lang="en"] { line-height: 1.7; }
+  .bar {
+    position: sticky; top: 0; z-index: 2;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .bar-inner {
+    max-width: 860px; margin: 0 auto; padding: 10px 16px;
+    display: flex; align-items: center; gap: 12px; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 8px; background: var(--primary);
+    display: grid; place-items: center; color: var(--bg); font-size: 15px; flex: none;
+  }
+  .brand-name { white-space: nowrap; }
+  .controls { display: flex; gap: 6px; flex-wrap: nowrap; }
+  @media (max-width: 480px) {
+    .brand-en { display: none; }
+    .controls button { padding: 8px 10px; }
+  }
+  .controls button {
+    font: inherit; font-size: 14px; line-height: 1; cursor: pointer;
+    padding: 9px 12px; min-height: 38px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  }
+  .controls button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 8px 16px 48px; }
+  article + article { border-top: 1px dashed var(--border); margin-top: 40px; padding-top: 8px; }
+  html.js article[hidden] { display: none; }
+  h1 { font-size: 1.75rem; line-height: 1.35; margin: 28px 0 4px; color: var(--primary); }
+  h2 { font-size: 1.2rem; line-height: 1.45; margin: 34px 0 8px; scroll-margin-top: 72px; }
+  h2 .n { color: var(--primary); margin-inline-end: 6px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-inline-start: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); font-size: 0.93rem; margin-bottom: 18px; }
+  .summary {
+    background: var(--primary-soft); border: 1px solid var(--border); border-radius: 16px;
+    padding: 14px 18px; box-shadow: var(--shadow);
+  }
+  .summary h2 { margin-top: 4px; }
+  .summary ul { margin-bottom: 4px; }
+  nav.toc {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    padding: 12px 18px; margin: 18px 0 8px; box-shadow: var(--shadow);
+  }
+  nav.toc strong { display: block; margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-inline-start: 22px; columns: 2; column-gap: 28px; font-size: 0.95rem; }
+  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
+  .table-wrap { overflow-x: auto; margin: 8px 0 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.93rem; min-width: 560px; }
+  th, td { text-align: start; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface-muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  .note { color: var(--muted); font-size: 0.93rem; }
+  .contact {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 12px 18px;
+  }
+  footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.88rem; }
+  bdi, .ltr { unicode-bidi: isolate; }
+  ol.steps { padding-inline-start: 24px; margin-bottom: 10px; }
+  ol.steps li { margin: 8px 0; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">م</span><span class="brand-name"><span lang="ar">مُسمِّع</span><span class="brand-en" lang="en"> · Musammi</span></span></div>
+    <div class="controls" role="group" aria-label="Language and theme · اللغة والمظهر">
+      <button type="button" data-lang="ar" aria-pressed="true" lang="ar">العربية</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" id="theme" aria-label="Toggle dark mode · الوضع الليلي">◐</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================== العربية ===================== -->
+<article id="ar" lang="ar" dir="rtl">
+  <h1>الدعم الفني لتطبيق مُسمِّع</h1>
+  <p class="meta">آخر تحديث: 6 ديسمبر 2026</p>
+  <p>هذه صفحة الدعم لمستخدمي تطبيق «مُسمِّع» (<span class="ltr">Musammi</span>) على App Store وGoogle Play، من المطوّر <strong>عمر الحربي</strong>. لا يوجد حساب في التطبيق، فلا يلزمك تسجيل دخول لتراسلنا.</p>
+
+  <section class="summary" aria-labelledby="ar-contact">
+    <h2 id="ar-contact">راسلنا</h2>
+    <p>البريد: <a href="mailto:user.ofh@gmail.com?subject=%D8%AF%D8%B9%D9%85%20%D9%85%D9%8F%D8%B3%D9%85%D9%91%D9%90%D8%B9" class="ltr" dir="ltr">user.ofh@gmail.com</a></p>
+    <p class="note">للشكاوى اكتب «شكوى» في العنوان مع وصف المشكلة وتاريخها، ونرد خلال 3 أيام عمل (<a href="../terms/?lang=ar#ar-19">شروط الاستخدام، القسم 19</a>).</p>
+  </section>
+
+  <h2 id="ar-1"><span class="n">1.</span>ما يفيدنا في رسالتك</h2>
+  <ul>
+    <li>نوع جهازك وإصدار نظامه (iOS أو أندرويد).</li>
+    <li>إصدار التطبيق: الإعدادات ← حول التطبيق.</li>
+    <li>ما حدث، وما فعلته قبله، ووقته تقريبًا. ولقطة شاشة إن أمكن.</li>
+    <li>لمشكلات الاشتراك: تقرير التشخيص من الإعدادات ← التشخيص ← «فحص سلامة البيانات» ← «نسخ التقرير»، ثم ألصقه في رسالتك. التقرير لا يحوي معرّفات ولا بيانات شخصية.</li>
+  </ul>
+  <p class="note">لا نطلب منك كلمات مرور ولا بيانات بطاقة دفع، فلا ترسلها.</p>
+
+  <h2 id="ar-2"><span class="n">2.</span>أسئلة شائعة</h2>
+  <ul>
+    <li><strong>التسميع لا يبدأ أو لا يسمعني:</strong> يحتاج التسميع اتصالًا بالإنترنت، وإذن الميكروفون (وإذن التعرف على الكلام في iOS). إن رفضت الإذن ففعّله من إعدادات جهازك.</li>
+    <li><strong>إلغاء الاشتراك:</strong> تلغي التجديد من «إدارة الاشتراك» في صفحة الاشتراك في بلس، أو من حسابك في المتجر، وتبقى ميزات بلس حتى نهاية المدة المدفوعة (<a href="../terms/?lang=ar#ar-6">القسم 6</a>).</li>
+    <li><strong>الاشتراك على جهاز جديد أو بعد إعادة التثبيت:</strong> «استعادة المشتريات» في صفحة الاشتراك، بحساب المتجر نفسه الذي اشتركت به.</li>
+    <li><strong>الاسترداد:</strong> وفق سياسة المتجر الذي اشتريت منه (<a href="../terms/?lang=ar#ar-7">القسم 7</a>).</li>
+    <li><strong>حذف بياناتك:</strong> الخطوات في <a href="../delete-data/?lang=ar">صفحة حذف البيانات</a>.</li>
+    <li><strong>خصوصيتك:</strong> ما يُجمع وما يُرسل وإلى من في <a href="../?lang=ar">سياسة الخصوصية</a>.</li>
+  </ul>
+
+  <h2 id="ar-3"><span class="n">3.</span>التواصل</h2>
+  <div class="contact">
+    <p><strong>عمر الحربي</strong>، مطوّر فرد، الرياض، المملكة العربية السعودية</p>
+    <p>البريد: <a href="mailto:user.ofh@gmail.com?subject=%D8%AF%D8%B9%D9%85%20%D9%85%D9%8F%D8%B3%D9%85%D9%91%D9%90%D8%B9" class="ltr" dir="ltr">user.ofh@gmail.com</a></p>
+  </div>
+</article>
+
+<!-- ===================== English ===================== -->
+<article id="en" lang="en" dir="ltr">
+  <h1>Musammi support</h1>
+  <p class="meta">Last updated: 6 December 2026</p>
+  <p>This is the support page for users of the Musammi (<span lang="ar" dir="rtl">مُسمِّع</span>) app on the App Store and Google Play, from the developer <strong>Omar Alharbi</strong>. The app has no accounts, so you don't need to sign in to contact us.</p>
+
+  <section class="summary" aria-labelledby="en-contact">
+    <h2 id="en-contact">Email us</h2>
+    <p>Email: <a href="mailto:user.ofh@gmail.com?subject=Musammi%20support">user.ofh@gmail.com</a></p>
+    <p class="note">For complaints, put "Complaint" in the subject with a description of the problem and when it happened. We reply within 3 business days (<a href="../terms/?lang=en#en-19">terms of use, section 19</a>).</p>
+  </section>
+
+  <h2 id="en-1"><span class="n">1.</span>What helps us in your message</h2>
+  <ul>
+    <li>Your device model and its system version (iOS or Android).</li>
+    <li>The app version: Settings → About.</li>
+    <li>What happened, what you did before it, and roughly when. A screenshot if you can.</li>
+    <li>For subscription problems: the diagnostics report from Settings → Diagnostics → "Check data integrity" → "Copy report", pasted into your message. The report contains no IDs or personal data.</li>
+  </ul>
+  <p class="note">We never ask for passwords or card details, so please don't send them.</p>
+
+  <h2 id="en-2"><span class="n">2.</span>Common questions</h2>
+  <ul>
+    <li><strong>Recitation doesn't start or doesn't hear me:</strong> recitation needs an internet connection and microphone permission (and speech recognition permission on iOS). If you declined a permission, turn it on in your device settings.</li>
+    <li><strong>Cancelling the subscription:</strong> turn off renewal from "Manage subscription" on the Plus subscription page, or from your store account. Plus features stay until the end of the paid period (<a href="../terms/?lang=en#en-6">section 6</a>).</li>
+    <li><strong>Subscription on a new device or after reinstalling:</strong> "Restore purchases" on the subscription page, with the same store account you subscribed with.</li>
+    <li><strong>Refunds:</strong> under the policy of the store you bought from (<a href="../terms/?lang=en#en-7">section 7</a>).</li>
+    <li><strong>Deleting your data:</strong> the steps are on the <a href="../delete-data/?lang=en">data deletion page</a>.</li>
+    <li><strong>Your privacy:</strong> what is collected, what is sent and to whom is in the <a href="../?lang=en">privacy policy</a>.</li>
+  </ul>
+
+  <h2 id="en-3"><span class="n">3.</span>Contact</h2>
+  <div class="contact">
+    <p><strong>Omar Alharbi</strong>, individual developer, Riyadh, Saudi Arabia</p>
+    <p>Email: <a href="mailto:user.ofh@gmail.com?subject=Musammi%20support">user.ofh@gmail.com</a></p>
+  </div>
+</article>
+</main>
+
+<footer>
+  <p lang="ar" dir="rtl"><a href="../?lang=ar">سياسة الخصوصية</a> · <a href="../terms/?lang=ar">شروط الاستخدام</a> · <a href="../delete-data/?lang=ar">حذف البيانات</a> · هذه الصفحة لا تستعمل ملفات تعريف الارتباط ولا أدوات تتبّع، وتستضيفها GitHub Pages.</p>
+  <p lang="en" dir="ltr"><a href="../?lang=en">Privacy policy</a> · <a href="../terms/?lang=en">Terms of use</a> · <a href="../delete-data/?lang=en">Data deletion</a> · This page uses no cookies or tracking, and is hosted on GitHub Pages.</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  var titles = { ar: 'الدعم الفني | مُسمِّع', en: 'Support | Musammi' };
+
+  function setLang(lang, remember) {
+    if (lang !== 'ar' && lang !== 'en') lang = 'ar';
+    document.getElementById('ar').hidden = lang !== 'ar';
+    document.getElementById('en').hidden = lang !== 'en';
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = titles[lang];
+    var buttons = document.querySelectorAll('[data-lang]');
+    for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-lang') === lang));
+    var footer = document.querySelectorAll('footer p');
+    for (var j = 0; j < footer.length; j++) footer[j].hidden = footer[j].lang !== lang;
+    if (remember) store.set('lang', lang);
+  }
+
+  var params = new URLSearchParams(location.search);
+  var hash = location.hash.slice(1, 3);
+  var preferred = params.get('lang') || (hash === 'ar' || hash === 'en' ? hash : null) || store.get('lang') ||
+    ((navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en');
+  setLang(preferred, false);
+
+  var langButtons = document.querySelectorAll('[data-lang]');
+  for (var k = 0; k < langButtons.length; k++) {
+    langButtons[k].addEventListener('click', function () {
+      setLang(this.getAttribute('data-lang'), true);
+      window.scrollTo(0, 0);
+    });
+  }
+
+  var saved = store.get('theme');
+  if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  document.getElementById('theme').addEventListener('click', function () {
+    var current = root.getAttribute('data-theme') ||
+      (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    store.set('theme', next);
+  });
+})();
+</script>
+</body>
+</html>
